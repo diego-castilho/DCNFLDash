@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-11-29T18:57:27.931Z",
+  "atualizadoEm": "2026-11-29T20:44:49.827Z",
   "verificadoEm": "2026-11-29",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -5002,7 +5002,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "5:15 - 2nd",
+          "parcial": "4:14 - 4th",
           "local": {
             "estadio": "Paycor Stadium",
             "cidade": "Cincinnati",
@@ -5028,7 +5028,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "11:39 - 2nd",
+          "parcial": "5:02 - 4th",
           "local": {
             "estadio": "Reliant Stadium",
             "cidade": "Houston",
@@ -5054,7 +5054,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "10:27 - 2nd",
+          "parcial": "6:48 - 4th",
           "local": {
             "estadio": "Lucas Oil Stadium",
             "cidade": "Indianapolis",
@@ -5080,7 +5080,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "8:54 - 2nd",
+          "parcial": "7:23 - 4th",
           "local": {
             "estadio": "EverBank Stadium",
             "cidade": "Jacksonville",
@@ -5106,7 +5106,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "13:03 - 2nd",
+          "parcial": "14:08 - 4th",
           "local": {
             "estadio": "Hard Rock Stadium",
             "cidade": "Miami Gardens",
@@ -5132,7 +5132,7 @@
           "horarioAConfirmar": false,
           "estado": "andamento",
           "placar": null,
-          "parcial": "8:23 - 2nd",
+          "parcial": "4:46 - 4th",
           "local": {
             "estadio": "U.S. Bank Stadium",
             "cidade": "Minneapolis",
