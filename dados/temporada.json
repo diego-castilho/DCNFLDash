@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-11-29T20:44:49.827Z",
+  "atualizadoEm": "2026-11-30T02:18:14.610Z",
   "verificadoEm": "2026-11-29",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -5000,9 +5000,12 @@
           "mandante": "CIN",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "4:14 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 9,
+            "mandante": 19
+          },
+          "parcial": null,
           "local": {
             "estadio": "Paycor Stadium",
             "cidade": "Cincinnati",
@@ -5026,9 +5029,12 @@
           "mandante": "HOU",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "5:02 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 23,
+            "mandante": 26
+          },
+          "parcial": null,
           "local": {
             "estadio": "Reliant Stadium",
             "cidade": "Houston",
@@ -5052,9 +5058,12 @@
           "mandante": "IND",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "6:48 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 34,
+            "mandante": 30
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lucas Oil Stadium",
             "cidade": "Indianapolis",
@@ -5078,9 +5087,12 @@
           "mandante": "JAX",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "7:23 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 37
+          },
+          "parcial": null,
           "local": {
             "estadio": "EverBank Stadium",
             "cidade": "Jacksonville",
@@ -5104,9 +5116,12 @@
           "mandante": "MIA",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "14:08 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 23,
+            "mandante": 12
+          },
+          "parcial": null,
           "local": {
             "estadio": "Hard Rock Stadium",
             "cidade": "Miami Gardens",
@@ -5130,9 +5145,12 @@
           "mandante": "MIN",
           "kickoff": "2026-11-29T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "4:46 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 14,
+            "mandante": 28
+          },
+          "parcial": null,
           "local": {
             "estadio": "U.S. Bank Stadium",
             "cidade": "Minneapolis",
@@ -5156,8 +5174,11 @@
           "mandante": "LAC",
           "kickoff": "2026-11-29T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 35,
+            "mandante": 10
+          },
           "parcial": null,
           "local": {
             "estadio": "SoFi Stadium",
@@ -5182,8 +5203,11 @@
           "mandante": "ARI",
           "kickoff": "2026-11-29T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 27,
+            "mandante": 17
+          },
           "parcial": null,
           "local": {
             "estadio": "State Farm Stadium",
@@ -5208,8 +5232,11 @@
           "mandante": "SF",
           "kickoff": "2026-11-29T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 20
+          },
           "parcial": null,
           "local": {
             "estadio": "Levi's Stadium",
@@ -5234,9 +5261,9 @@
           "mandante": "CLE",
           "kickoff": "2026-11-30T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "8:04 - 2nd",
           "local": {
             "estadio": "Huntington Bank Field",
             "cidade": "Cleveland",

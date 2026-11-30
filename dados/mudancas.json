@@ -1,6 +1,75 @@
 {
   "entradas": [
     {
+      "quando": "2026-11-30T02:18:14.613Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873087",
+          "jogo": "NO @ CIN",
+          "rotulo": "Semana 12",
+          "placar": "9 x 19"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873085",
+          "jogo": "BAL @ HOU",
+          "rotulo": "Semana 12",
+          "placar": "23 x 26"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873088",
+          "jogo": "NYG @ IND",
+          "rotulo": "Semana 12",
+          "placar": "34 x 30"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873090",
+          "jogo": "TEN @ JAX",
+          "rotulo": "Semana 12",
+          "placar": "20 x 37"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873089",
+          "jogo": "NYJ @ MIA",
+          "rotulo": "Semana 12",
+          "placar": "23 x 12"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873084",
+          "jogo": "ATL @ MIN",
+          "rotulo": "Semana 12",
+          "placar": "14 x 28"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873093",
+          "jogo": "NE @ LAC",
+          "rotulo": "Semana 12",
+          "placar": "35 x 10"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873092",
+          "jogo": "WAS @ ARI",
+          "rotulo": "Semana 12",
+          "placar": "27 x 17"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873091",
+          "jogo": "SEA @ SF",
+          "rotulo": "Semana 12",
+          "placar": "17 x 20"
+        }
+      ]
+    },
+    {
       "quando": "2026-11-28T08:11:37.985Z",
       "origem": "sync-grade-br",
       "mudancas": [
