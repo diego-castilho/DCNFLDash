@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-11-30T11:57:13.430Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873086",
+          "jogo": "LV @ CLE",
+          "rotulo": "Semana 12",
+          "placar": "16 x 13"
+        }
+      ]
+    },
+    {
       "quando": "2026-11-30T02:18:14.613Z",
       "origem": "sync-espn",
       "mudancas": [
