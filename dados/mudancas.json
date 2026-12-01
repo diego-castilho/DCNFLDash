@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-01T16:47:55.161Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873094",
+          "jogo": "CAR @ TB",
+          "rotulo": "Semana 12",
+          "placar": "38 x 20"
+        }
+      ]
+    },
+    {
       "quando": "2026-11-30T11:57:13.430Z",
       "origem": "sync-espn",
       "mudancas": [
