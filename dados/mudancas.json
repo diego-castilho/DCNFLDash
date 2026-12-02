@@ -1,6 +1,20 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-02T08:23:11.205Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "horário alterado",
+          "id": "401873119",
+          "jogo": "KC @ CIN",
+          "rotulo": "Semana 14",
+          "de": "2026-12-13T21:25Z",
+          "para": "2026-12-13T18:00Z"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-01T16:47:55.161Z",
       "origem": "sync-espn",
       "mudancas": [
