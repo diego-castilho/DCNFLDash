@@ -1,6 +1,56 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-04T09:03:39.583Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Jaguars @ Bears",
+          "rotulo": "Semana 13",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Bengals @ Browns",
+          "rotulo": "Semana 13",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Panthers @ Vikings",
+          "rotulo": "Semana 13",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Bills @ Patriots",
+          "rotulo": "Semana 13",
+          "canais": "sportv, getv"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Texans @ Steelers",
+          "rotulo": "Semana 13",
+          "canais": "sportv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-04T09:03:37.598Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873096",
+          "jogo": "KC @ LAR",
+          "rotulo": "Semana 13",
+          "placar": "17 x 10"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-02T08:23:11.205Z",
       "origem": "sync-espn",
       "mudancas": [

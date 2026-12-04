@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-02T08:23:11.204Z",
-  "verificadoEm": "2026-12-03",
+  "atualizadoEm": "2026-12-04T09:03:37.595Z",
+  "verificadoEm": "2026-12-04",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -5328,8 +5328,11 @@
           "mandante": "LAR",
           "kickoff": "2026-12-04T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 10
+          },
           "parcial": null,
           "local": {
             "estadio": "SoFi Stadium",
