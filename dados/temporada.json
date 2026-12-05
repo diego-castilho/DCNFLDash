@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-04T09:03:37.595Z",
+  "atualizadoEm": "2026-12-05T19:00:55.023Z",
   "verificadoEm": "2026-12-05",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6921,9 +6921,10 @@
             "uf": "MI",
             "pais": "USA"
           },
-          "emissoraEua": "ESPN",
+          "emissoraEua": "ESPN/ABC",
           "emissoras": [
-            "espn"
+            "espn",
+            "abc"
           ],
           "pacote": "MNF",
           "nota": ""
