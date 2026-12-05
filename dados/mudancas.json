@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-05T09:20:00.053Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "Cowboys @ Seahawks",
+          "rotulo": "Semana 13",
+          "canais": "espn",
+          "de": "espn"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-04T09:03:39.583Z",
       "origem": "sync-grade-br",
       "mudancas": [
