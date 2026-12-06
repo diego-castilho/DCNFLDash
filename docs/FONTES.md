@@ -44,8 +44,27 @@ que é regra pública e não tem desempate.
 
 Outros campos aproveitados: `gamesBehind`, `vs. Conf.`, `vs. Div.` e `streak`.
 
-O endpoint **não** traz selo de classificação garantida (`note` vem nulo), então
-"clinched" ainda não existe no painel.
+### Classificação garantida e eliminação
+
+O mesmo endpoint traz o stat **`clincher`**, com os símbolos da tabela oficial da NFL:
+
+| Símbolo | Significa |
+|---|---|
+| `*` | melhor campanha da conferência garantida |
+| `z` | divisão garantida |
+| `y` | wild card garantido |
+| `x` | vaga nos playoffs garantida |
+| `e` | eliminado |
+
+O stat **só existe depois que há algo a declarar** — até lá ele simplesmente não vem na
+lista, e o painel não mostra selo nenhum. Por isso o campo aparece vazio em novembro e se
+preenche sozinho no fim de dezembro.
+
+Vale o registro de como isso quase virou trabalho à toa: a primeira leitura procurou um
+campo `note` nas entradas, viu nulo e concluiu que a ESPN não publicava clinch. A
+conclusão seria calcular eliminação matemática por conta própria — conservadora, sempre
+atrasada em relação à oficial e sujeita a errar em empate. O campo existia, com outro nome.
+**Antes de calcular, procurar.**
 
 ### A armadilha da numeração dos playoffs
 

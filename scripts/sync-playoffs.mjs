@@ -41,7 +41,12 @@ function achatar(no, conf = null) {
       atras: n("gamesBehind"),
       naConferencia: d("vs. Conf.") || null,
       naDivisao: d("vs. Div.") || null,
-      sequencia: n("streak") ?? 0
+      sequencia: n("streak") ?? 0,
+      // A própria ESPN marca quem já garantiu e quem já caiu, com os mesmos símbolos da
+      // tabela impressa: * melhor campanha, z divisão, y wild card, x vaga, e eliminado.
+      // O campo só existe depois que há algo a declarar — até lá vem undefined, e o
+      // painel não mostra selo nenhum. Nada aqui é calculado por nós; ver docs/FONTES.md.
+      situacao: e.stats.find(s => s.name === "clincher")?.displayValue || null
     };
   });
   return [...linhas, ...(no.children || []).flatMap(f => achatar(f, c))];

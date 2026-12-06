@@ -116,6 +116,16 @@
 - **Super Bowl deixou de se chamar Pro Bowl.** O rótulo da semana 4 dos playoffs agora é
   confirmado pela manchete da ESPN, não pelo número da semana.
 
+## Pronto — v0.8.1
+
+- **Selo de classificação garantida e de eliminação**, lido do campo `clincher` da ESPN —
+  os mesmos símbolos da tabela oficial da NFL, por extenso. Nada é calculado pelo painel:
+  enquanto a ESPN não declara, não há selo. O cartão de posição do Pittsburgh passa a dizer
+  o que foi declarado em vez de "hoje".
+- **Branch `develop` aposentada.** Para um repositório de uma pessoa, com publicação
+  contínua e um bot commitando dados em `main` a cada 30 minutos, ela não integrava nada —
+  só acumulava atraso e arrastava commits de dados a cada volta. Ver docs/GITFLOW.md.
+
 ## Próximo — v0.9.0
 
 **Pós-jogo do Steelers.** Box score resumido do último jogo — jardas, turnovers, líderes de

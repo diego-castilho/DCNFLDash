@@ -141,7 +141,8 @@ As duas conferências inteiras, 16 times cada, **em ordem de seed oficial da ESP
   "conferencias": {
     "AFC": [{ "sigla": "PIT", "conferencia": "AFC", "divisao": "Norte", "seed": 6,
               "vitorias": 7, "derrotas": 4, "empates": 0, "aproveitamento": 0.636,
-              "atras": 3, "naConferencia": "4-3", "naDivisao": "2-2", "sequencia": 1 }]
+              "atras": 3, "naConferencia": "4-3", "naDivisao": "2-2", "sequencia": 1,
+              "situacao": null }]
   }
 }
 ```
@@ -150,6 +151,10 @@ Guardamos a conferência inteira, não só os sete classificados, porque o paine
 lista para dizer "6º da AFC" ao lado de qualquer time da grade. Cortar em sete obrigaria o
 painel a manter uma segunda ordenação — a nossa, aproximada — que é exatamente o que este
 arquivo existe para evitar.
+
+`situacao` é o `clincher` oficial da ESPN (`*` melhor campanha, `z` divisão, `y` wild
+card, `x` vaga, `e` eliminado) e fica `null` enquanto não houver nada declarado — o que
+é o normal até o fim de dezembro. O painel não deduz nada: sem campo, sem selo.
 
 O arquivo **não** monta o chaveamento. Os confrontos saem da aritmética da NFL sobre os
 seeds e, assim que houver jogo de playoff com times definidos em `temporada.json`, dos
