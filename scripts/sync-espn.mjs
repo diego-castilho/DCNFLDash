@@ -20,7 +20,17 @@ const FASES = [
   { seasontype: 2, semanas: 18, fase: "regular" },
   { seasontype: 3, semanas: 5,  fase: "playoffs" }
 ];
-const NOMES_PLAYOFF = { 1: "Wild Card", 2: "Divisional", 3: "Final de Conferência", 4: "Pro Bowl", 5: "Super Bowl" };
+// A ESPN numera as semanas do seasontype=3 sem reservar lugar para o Pro Bowl: em 2026
+// a semana 4 é o Super Bowl LXI (14/02, SoFi Stadium). Não dá para confiar só no número,
+// porque a numeração já mudou entre temporadas — por isso o rótulo é confirmado pela
+// manchete que a própria ESPN manda em notes[0].headline. Ver docs/FONTES.md.
+const NOMES_PLAYOFF = { 1: "Wild Card", 2: "Divisional", 3: "Final de Conferência", 4: "Super Bowl", 5: "Super Bowl" };
+const rotuloPelaNota = jogos => {
+  const notas = jogos.map(j => j.nota || "");
+  if (notas.every(n => /super bowl/i.test(n))) return "Super Bowl";
+  if (notas.every(n => /pro bowl/i.test(n))) return "Pro Bowl";
+  return null;
+};
 
 function estadoDe(status) {
   const n = status?.type?.name || "";
@@ -144,6 +154,8 @@ for (const { seasontype, semanas: qtd, fase } of FASES) {
     buscadas++;
     if (!jogos.length) continue;
     jogos.sort((a, b) => a.kickoff.localeCompare(b.kickoff) || (a.mandante || "").localeCompare(b.mandante || ""));
+    const rotuloConfirmado = fase === "playoffs" ? rotuloPelaNota(jogos) : null;
+    if (rotuloConfirmado) for (const j of jogos) j.rotulo = rotuloConfirmado;
     semanas.push({
       fase, numero: n,
       rotulo: jogos[0].rotulo,
