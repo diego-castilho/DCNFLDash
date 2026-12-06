@@ -50,13 +50,20 @@
     <div class="numeros" id="numeros"></div>
   </section>
 
-  <!-- CORRIDA DOS PLAYOFFS -------------------------------------------------->
+  <!-- PLAYOFFS: TABELA E MAPA ----------------------------------------------->
   <section class="bloco">
     <div class="cab">
-      <h2>Corrida dos playoffs</h2>
-      <p>Calculado a partir dos jogos já encerrados. Critérios de desempate simplificados — ver documentação.</p>
+      <h2>Playoffs</h2>
+      <p id="playoffsSub"></p>
+      <!-- Tabela e mapa são a MESMA informação em duas leituras, por isso trocam dentro
+           do bloco: o resto da página não se mexe e ninguém perde onde estava. -->
+      <div class="visoes" id="playoffsVisoes" role="tablist" aria-label="Como ver os playoffs">
+        <button type="button" role="tab" data-visao="tabela" aria-selected="true">Tabela</button>
+        <button type="button" role="tab" data-visao="mapa" aria-selected="false">Mapa</button>
+      </div>
     </div>
-    <div class="conf">
+
+    <div class="conf" id="playoffsTabela">
       <div class="card">
         <h3>AFC Norte</h3>
         <table class="tab" id="tabDivisao"></table>
@@ -79,6 +86,8 @@
         <ul class="olho" id="deOlho"></ul>
       </div>
     </div>
+
+    <div id="playoffsMapa" hidden></div>
   </section>
 
   <!-- GRADE DA RODADA ------------------------------------------------------->
