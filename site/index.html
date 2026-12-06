@@ -26,23 +26,33 @@
 
   <!-- PRÓXIMO JOGO DO PITTSBURGH ------------------------------------------->
   <section class="hero" id="hero" hidden>
+    <!-- Camada de fundo: tinta das duas cores e os escudos gigantes sangrando pelas
+         bordas. É decoração pura — fica fora do fluxo e fora do leitor de tela. -->
+    <div class="hero-fundo" aria-hidden="true"><img id="heroMarcaA" alt=""><img id="heroMarcaB" alt=""></div>
+
     <div class="hero-topo">
-      <span class="rot" id="heroRotulo"></span>
-      <h2 id="heroTitulo">Próximo jogo</h2>
+      <div>
+        <span class="rot" id="heroRotulo"></span>
+        <h2 id="heroTitulo">Próximo jogo</h2>
+      </div>
       <div class="hero-selos" id="heroSelos"></div>
     </div>
-    <div class="hero-corpo">
-      <div class="hero-mat" id="heroMat"></div>
-      <div class="hero-lado">
-        <div class="hero-cd"><strong id="heroContagem">—</strong><span id="heroContagemRot">para o kickoff</span></div>
-        <dl class="hero-info">
-          <div><dt>Quando</dt><dd id="heroQuando">—</dd></div>
-          <div><dt>No Brasil</dt><dd id="heroOnde">—</dd></div>
-          <div><dt>Nos EUA</dt><dd id="heroEua">—</dd></div>
-          <div><dt>Local</dt><dd id="heroLocal">—</dd></div>
-        </dl>
+
+    <div class="hero-duelo">
+      <div class="hero-time" id="heroTimeA"></div>
+      <div class="hero-meio">
+        <strong id="heroContagem">—</strong>
+        <span id="heroContagemRot">para o kickoff</span>
       </div>
+      <div class="hero-time dir" id="heroTimeB"></div>
     </div>
+
+    <dl class="hero-pe">
+      <div><dt>Quando</dt><dd id="heroQuando">—</dd></div>
+      <div><dt>No Brasil</dt><dd id="heroOnde">—</dd></div>
+      <div><dt>Nos EUA</dt><dd id="heroEua">—</dd></div>
+      <div><dt>Local</dt><dd id="heroLocal">—</dd></div>
+    </dl>
   </section>
 
   <!-- NÚMEROS --------------------------------------------------------------->

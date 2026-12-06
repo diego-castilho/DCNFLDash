@@ -62,6 +62,32 @@ function estadoVisual(j) {
   return "agendado";
 }
 
+/* A cor de identidade de um time, utilizável sobre fundo escuro.
+
+   O catálogo guarda a cor principal e a de texto, e para vários times a principal é
+   preta ou quase (Pittsburgh é #000000, Houston é #03202F). Pintar com ela num painel
+   escuro não pinta nada. Então: se a cor principal tem matiz, ela é clareada até uma
+   faixa que aparece; se não tem matiz nenhum — preto, branco, cinza —, quem vale é a
+   cor de texto, que é justamente o acento da marca (o dourado do Pittsburgh). */
+function corDoTime(sigla) {
+  const t = times[sigla] || {};
+  const hsl = hex => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || "");
+    if (!m) return null;
+    const n = parseInt(m[1], 16);
+    const r = (n >> 16) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255;
+    const max = Math.max(r, g, b), min = Math.min(r, g, b), d = max - min;
+    let h = 0;
+    if (d) h = max === r ? ((g - b) / d + (g < b ? 6 : 0)) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return { h: h * 60, s: d ? d / (1 - Math.abs(max + min - 1)) : 0, l: (max + min) / 2 };
+  };
+  const c = hsl(t.cor);
+  const base = c && c.s > 0.12 ? c : hsl(t.corTexto) || { h: 42, s: .9, l: .5 };
+  const l = Math.min(0.58, Math.max(0.42, base.l));       // clareia o escuro, apaga o estourado
+  const s = Math.min(0.85, Math.max(0.45, base.s));
+  return `hsl(${Math.round(base.h)} ${Math.round(s * 100)}% ${Math.round(l * 100)}%)`;
+}
+
 /* ---------- marcas de canal --------------------------------------------- */
 /* Três formas de representar um canal, nesta ordem de preferência:
    imagem → caminho SVG embutido → marca tipográfica. A imagem tem prioridade e
@@ -269,10 +295,24 @@ function situacao(j) {
 
   const casa = alvo.mandante === ME;
   const adv = casa ? alvo.visitante : alvo.mandante;
-  const bloco = s => `<div class="hero-time">${escudo(s)}<div>
-      <div class="nm">${time(s).apelido}</div>
-      <div class="sg">${s} ${classificacaoDe(s)}</div></div></div>`;
-  $("#heroMat").innerHTML = bloco(ME) + `<span class="hero-vs">${casa ? "recebe" : "visita"}</span>` + bloco(adv);
+  const pinta = (alvoEl, sigla, emCasa) => {
+    const el = $(alvoEl);
+    el.style.setProperty("--c", corDoTime(sigla));
+    el.innerHTML = `<span class="esc">${escudo(sigla)}</span>
+      <div class="txt">
+        <div class="nm">${time(sigla).apelido}</div>
+        <div class="sg"><span class="sg-sig">${sigla}</span>${classificacaoDe(sigla)}
+          <span class="mando">${emCasa ? "casa" : "fora"}</span></div>
+      </div>`;
+  };
+  pinta("#heroTimeA", ME, casa);
+  pinta("#heroTimeB", adv, !casa);
+
+  // As marcas d'água do fundo usam os mesmos escudos, só que gigantes e quase apagadas.
+  $("#heroMarcaA").src = time(ME).escudo;
+  $("#heroMarcaB").src = time(adv).escudo;
+  $("#hero").style.setProperty("--ca", corDoTime(ME));
+  $("#hero").style.setProperty("--cb", corDoTime(adv));
 
   $("#heroRotulo").innerHTML = `${alvo.rotulo} · ${casa ? "em Pittsburgh" : "fora de casa"}`;
   $("#heroSelos").innerHTML = seloPacote(alvo.pacote, "grande") + seloLiga(ME) + seloLiga(adv);
@@ -549,11 +589,11 @@ const logoConf = c => conferencias[c]?.logo
     for (const b of botoes) b.setAttribute("aria-selected", String(b.dataset.visao === visao));
     $("#playoffsSub").textContent = visao === "mapa"
       ? (HA_PLAYOFF_DEFINIDO
-          ? "Chaveamento real, preenchido a cada rodada. Seeds oficiais da ESPN."
-          : "Como ficaria o chaveamento se os playoffs começassem hoje. Seeds oficiais da ESPN.")
+          ? "Chaveamento real, preenchido a cada rodada."
+          : "O chaveamento se os playoffs começassem hoje.")
       : (SEED_OFICIAL
-          ? "Classificação e seeds oficiais da ESPN, com todos os critérios de desempate da NFL aplicados."
-          : "Calculado a partir dos jogos já encerrados — critérios de desempate simplificados.");
+          ? "Seeds oficiais da ESPN, com os desempates da NFL."
+          : "Calculado dos jogos encerrados — desempate simplificado.");
     try { localStorage.setItem(CHAVE, JSON.stringify({ fase, visao })); } catch { /* idem */ }
   }
 
