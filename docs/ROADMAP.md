@@ -116,6 +116,20 @@
 - **Super Bowl deixou de se chamar Pro Bowl.** O rótulo da semana 4 dos playoffs agora é
   confirmado pela manchete da ESPN, não pelo número da semana.
 
+## Pronto — v0.8.2
+
+- **Hero redesenhado como card de transmissão.** O confronto ocupa o centro, que era
+  espaço morto, com os escudos grandes em anéis da cor de cada time e a contagem
+  regressiva entre os dois — o lugar do "vs" num placar de TV. As cores das duas equipes
+  entram pelas laterais do fundo e os escudos aparecem como marca dágua cortada pela
+  borda. Os quatro dados (quando, Brasil, EUA, local) saíram da coluna alta à direita e
+  viraram uma faixa: o box encolheu de ~360px para 282px e ficou mais cheio.
+- **Cor de identidade utilizável.** Metade dos times tem cor principal preta ou quase
+  (Pittsburgh é #000000), que não pinta nada num painel escuro. A cor agora é clareada
+  até uma faixa visível e, quando não tem matiz nenhum, quem vale é a cor de texto — que
+  é justamente o acento da marca.
+- **Textos do bloco Playoffs encurtados** para caber em uma linha.
+
 ## Pronto — v0.8.1
 
 - **Selo de classificação garantida e de eliminação**, lido do campo `clincher` da ESPN —

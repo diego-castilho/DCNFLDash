@@ -5,4 +5,5 @@ _site/
 
 # Maquetes de layout feitas no chat, fora do fluxo do painel
 previa-*.html
+painel-para-comentar.html
 Claude outputs/
