@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-05T19:00:55.023Z",
-  "verificadoEm": "2026-12-05",
+  "atualizadoEm": "2026-12-06T03:20:00.136Z",
+  "verificadoEm": "2026-12-06",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -8059,7 +8059,7 @@
     {
       "fase": "playoffs",
       "numero": 4,
-      "rotulo": "Pro Bowl",
+      "rotulo": "Super Bowl",
       "inicio": "2027-02-14T23:30Z",
       "fim": "2027-02-14T23:30Z",
       "jogos": [
@@ -8067,7 +8067,7 @@
           "id": "401873270",
           "fase": "playoffs",
           "semana": 4,
-          "rotulo": "Pro Bowl",
+          "rotulo": "Super Bowl",
           "aDefinir": true,
           "visitante": null,
           "mandante": null,
