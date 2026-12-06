@@ -52,6 +52,12 @@ jobs:
       - name: Descobrir o canal brasileiro (agenda do ge)
         run: node scripts/sync-grade-br.mjs
 
+      # Os seeds vêm da própria ESPN, já com os desempates da NFL resolvidos: é o que
+      # desenha o chaveamento. Roda depois do scoreboard porque a classificação só muda
+      # quando um jogo encerra.
+      - name: Atualizar os seeds de playoff (ESPN)
+        run: node scripts/sync-playoffs.mjs
+
       - name: Preencher o que é regra fixa da temporada
         run: node scripts/aplicar-regras-br.mjs
 

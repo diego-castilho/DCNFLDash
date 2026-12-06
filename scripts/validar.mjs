@@ -20,6 +20,7 @@ const gradeBr = lerJson("dados/canais-br.json");
 const emissoras = lerJson("dados/emissoras-eua.json");
 const pacotes = lerJson("dados/pacotes.json");
 const conferencias = lerJson("dados/conferencias.json");
+const playoffs = lerJson("dados/playoffs.json", null);
 
 if (!temporada) erro("dados/temporada.json não existe ou não é JSON válido");
 if (!times) erro("dados/times.json não existe ou não é JSON válido");
@@ -100,6 +101,45 @@ for (const [nome, catalogo] of [["emissora", emissoras], ["pacote", pacotes], ["
   }
 }
 
+// ---- seeds de playoff --------------------------------------------------
+// O chaveamento inteiro é desenhado a partir deste arquivo. Um seed repetido ou
+// faltando não quebra nada visivelmente: desenha um confronto errado com cara de
+// certo, que é o pior tipo de defeito num painel. Por isso as regras são duras.
+// A ausência do arquivo é aviso, não erro — o painel cai no cálculo local.
+if (!playoffs) {
+  aviso("dados/playoffs.json não existe — o painel vai usar a ordenação local, aproximada");
+} else {
+  const VAGAS = playoffs.vagasPorConferencia;
+  if (VAGAS !== 7) erro(`playoffs.json diz ${VAGAS} vagas por conferência, esperava 7`);
+  if (!playoffs.verificadoEm) erro("playoffs.json sem verificadoEm");
+
+  for (const conf of ["AFC", "NFC"]) {
+    const lista = playoffs.conferencias?.[conf];
+    if (!Array.isArray(lista) || lista.length !== 16) {
+      erro(`playoffs.json: ${conf} tem ${lista?.length ?? 0} times, esperava 16`);
+      continue;
+    }
+    const seeds = lista.map(t => t.seed);
+    const esperado = Array.from({ length: 16 }, (_, i) => i + 1);
+    if (seeds.join(",") !== esperado.join(",")) {
+      erro(`playoffs.json: seeds da ${conf} não são 1..16 em ordem (${seeds.join(",")})`);
+    }
+    for (const t of lista) {
+      if (!times[t.sigla]) erro(`playoffs.json: ${conf} traz sigla desconhecida "${t.sigla}"`);
+      else if (times[t.sigla].conferencia !== conf) {
+        erro(`playoffs.json: ${t.sigla} está listado na ${conf} mas é da ${times[t.sigla].conferencia}`);
+      }
+      if (!Number.isInteger(t.vitorias) || !Number.isInteger(t.derrotas)) {
+        erro(`playoffs.json: ${t.sigla} sem campanha válida`);
+      }
+    }
+  }
+
+  // Dois dias sem verificar na reta final da temporada quer dizer que o sync parou.
+  const diasParado = Math.floor((Date.now() - Date.parse(playoffs.verificadoEm)) / 864e5);
+  if (diasParado > 2) aviso(`playoffs.json sem verificar há ${diasParado} dias`);
+}
+
 // ---- catálogos ---------------------------------------------------------
 for (const [sig, t] of Object.entries(times)) {
   if (!t.conferencia || !t.divisao) erro(`time ${sig} sem conferência/divisão`);
@@ -109,6 +149,7 @@ for (const [sig, t] of Object.entries(times)) {
 // ---- resultado ---------------------------------------------------------
 console.log(`jogos: ${ids.size} (${finais} encerrados, ${andamento} em andamento, ${agendados} agendados)`);
 console.log(`grade br: ${Object.keys(gradeBr.jogos || {}).length} jogos com canal definido`);
+if (playoffs) console.log(`seeds: AFC ${playoffs.conferencias.AFC.slice(0, 7).map(t => t.sigla).join(" ")} | NFC ${playoffs.conferencias.NFC.slice(0, 7).map(t => t.sigla).join(" ")}`);
 for (const a of avisos) console.log(`AVISO ${a}`);
 for (const e of erros) console.error(`ERRO  ${e}`);
 if (erros.length) { console.error(`\n${erros.length} erro(s) — dados rejeitados`); process.exit(1); }

@@ -444,3 +444,105 @@ img{max-width:100%}
   .hero-lado{width:100%}
   .hero-info{flex:1}
 }
+
+/* ---------- mapa dos playoffs -------------------------------------------- */
+/* Geometria de chave: cada coluna posiciona as caixas pela altura exata que o
+   chaveamento manda, e as duas que alimentam a mesma caixa seguinte ficam agrupadas
+   em par — o vão de dentro do par é onde a próxima cabe. É isso que permite as
+   colunas se sobreporem em um terço da largura sem nenhuma caixa encostar na outra.
+   `justify-content` não serve aqui: distribui igual e não garante nada. */
+:root{ --mp-card:127px; }
+/* [hidden] é estilo do navegador e perde para qualquer classe com display próprio —
+   sem isto a tabela continua na tela com o mapa selecionado. */
+[hidden]{display:none !important}
+
+.visoes{display:flex;gap:6px}
+.visoes button{
+  background:var(--carta);border:1px solid var(--linha);color:var(--texto2);
+  border-radius:999px;padding:5px 14px;font:inherit;font-size:12.5px;cursor:pointer}
+.visoes button:hover{border-color:#36405A;color:var(--texto)}
+.visoes button[aria-selected="true"]{background:var(--ouro);border-color:var(--ouro);color:#111;font-weight:600}
+
+.mp-cab{display:flex;margin-bottom:10px}
+.mp-cab span{flex:1 1 0;padding:0 10px;font-size:10px;text-transform:uppercase;
+  letter-spacing:.12em;color:var(--texto3);text-align:center}
+.mp-cab span.sb{flex:0 0 240px}
+.mp-cab span.av,.mp-cab span.av2{margin-left:-100px}
+.mp-cab span.av-d,.mp-cab span.av2-d{margin-right:-100px}
+
+.mp{display:flex;align-items:stretch;height:912px}
+.mp-col{flex:1 1 0;position:relative;padding:0 8px}
+.mp-col > .mp-jg{position:absolute;left:8px;right:8px;top:var(--y);transform:translateY(-50%)}
+.r1 > .mp-jg:nth-child(2){--y:7%}  .r1 > .mp-jg:nth-child(3){--y:39.4%}
+.r1 > .mp-jg:nth-child(4){--y:60.6%}.r1 > .mp-jg:nth-child(5){--y:93%}
+.r2 > .mp-jg:nth-child(2){--y:23.2%}.r2 > .mp-jg:nth-child(3){--y:76.8%}
+.r3 > .mp-jg:nth-child(2){--y:50%}
+.mp-col.sb{flex:0 0 240px}
+.mp-col.sb > .mp-sb{position:absolute;left:8px;right:8px;top:50%;transform:translateY(-50%)}
+.mp-col.av,.mp-col.av2{margin-left:-100px}
+.mp-col.av-d,.mp-col.av2-d{margin-right:-100px}
+.mp-col.av .mp-jg::before,.mp-col.av2 .mp-jg::before,
+.mp-col.av-d .mp-jg::before,.mp-col.av2-d .mp-jg::before{
+  content:"";position:absolute;top:24%;bottom:24%;width:3px;border-radius:2px;background:#3941547a}
+.mp-col.av .mp-jg::before,.mp-col.av2 .mp-jg::before{left:-10px}
+.mp-col.av-d .mp-jg::before,.mp-col.av2-d .mp-jg::before{right:-10px}
+.mp-rot{display:none;font-size:10px;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--texto3);margin:8px 0 0}
+
+/* Todas as caixas com a mesma altura: a do descanso tem uma linha a menos e, sem isso,
+   ficaria menor que as vizinhas na mesma coluna. */
+.mp-jg{background:var(--carta);border:1px solid var(--linha);border-radius:12px;
+  padding:9px 11px;position:relative;min-height:var(--mp-card);
+  display:flex;flex-direction:column;justify-content:center}
+.mp-jg.bye{border-style:dashed;opacity:.92;justify-content:flex-start}
+.mp-jg.bye .mp-t{margin-top:auto;margin-bottom:auto}
+.mp-top{text-align:center;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--texto3);margin-bottom:7px}
+.mp-t{display:grid;grid-template-columns:16px 32px minmax(0,1fr) auto 28px;
+  align-items:center;gap:6px;padding:3px 0}
+.mp-t .sd{font-size:10px;color:var(--texto3);text-align:center;font-variant-numeric:tabular-nums}
+.mp-t .lg img{width:32px;height:32px;object-fit:contain;display:block}
+.mp-t .nm{font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mp-t .rc{font-size:10px;color:var(--texto3);font-variant-numeric:tabular-nums}
+.mp-t .pt{text-align:right;font-size:16px;font-weight:700;color:var(--texto3);font-variant-numeric:tabular-nums}
+.mp-t.v .nm{font-weight:650}.mp-t.v .pt{color:var(--texto)}
+.mp-t.p{color:var(--texto3)}.mp-t.p .lg img{filter:grayscale(1);opacity:.6}
+.mp-t.vazio .nm{color:var(--texto3);font-style:italic}
+.mp-tv{margin-top:7px;display:flex;align-items:center;gap:5px}
+.mp-tv .qd{margin-left:auto;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--texto3);white-space:nowrap}
+.mp-tbd{color:var(--texto3);font-size:10.5px;border:1px dashed var(--linha);
+  border-radius:6px;padding:3px 7px}
+
+.mp-sb{background:linear-gradient(160deg,var(--ouro-fraco),var(--carta));
+  border:1px solid #4A3B10;border-radius:14px;padding:12px}
+.mp-sb .mp-jg{background:none;border:0;padding:0;min-height:0}
+.mp-sb-t{text-align:center;font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ouro);margin-bottom:8px}
+
+/* AFC e NFC acompanham os lados do chaveamento. */
+.foras{display:flex;gap:28px;margin-top:26px}
+.fora-bl{flex:1 1 0;min-width:0}
+.fora-bl.dir .fora-cab,.fora-bl.dir .fora-ch{justify-content:flex-end}
+.fora-cab{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.fora-cab img{height:22px}
+.fora-cab h3{margin:0;font-size:14px;letter-spacing:.04em}
+.fora-ch{display:flex;gap:8px;flex-wrap:wrap}
+.fora-ch .bl{display:inline-flex;align-items:center;gap:6px;background:var(--carta);
+  border:1px solid var(--linha);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--texto2)}
+.fora-ch .bl img{width:20px;height:20px;object-fit:contain}
+.fora-ch .bl b{color:var(--texto);font-weight:600;font-variant-numeric:tabular-nums}
+.fora-ch .bl i{font-style:normal;color:var(--texto3);font-size:10.5px}
+
+@media (max-width:1100px){
+  .mp-cab{display:none}
+  .mp{display:block;height:auto}
+  .mp-col{padding:0;margin:0 !important;display:flex;flex-direction:column;gap:10px}
+  .mp-col > .mp-jg,.mp-col.sb > .mp-sb{position:static;transform:none}
+  .mp-col .mp-jg::before{display:none}
+  .mp-rot{display:block}
+  .foras{display:block}
+  .fora-bl.dir{margin-top:20px}
+  .fora-bl.dir .fora-cab,.fora-bl.dir .fora-ch{justify-content:flex-start}
+  .fora-bl.dir .fora-cab{flex-direction:row-reverse;justify-content:flex-end}
+}

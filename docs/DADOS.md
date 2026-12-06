@@ -130,19 +130,45 @@ A separação tem um efeito prático: como `atualizadoEm` só se mexe quando o c
 sync de 30 em 30 minutos não gera commit só porque o relógio andou. Commita quando algo
 muda de verdade — ou uma vez por dia, quando `verificadoEm` vira.
 
-## Classificação: o que é calculado e onde é aproximado
+## `playoffs.json`
 
-Campanha, divisão e seeding saem de `temporada.json`, considerando só jogos com
-`estado: "final"` e `fase: "regular"`.
+As duas conferências inteiras, 16 times cada, **em ordem de seed oficial da ESPN**:
 
-Desempate aplicado, nesta ordem: **aproveitamento → confronto direto → campanha na divisão
-→ saldo de pontos.**
+```json
+{
+  "temporada": 2026,
+  "vagasPorConferencia": 7,
+  "conferencias": {
+    "AFC": [{ "sigla": "PIT", "conferencia": "AFC", "divisao": "Norte", "seed": 6,
+              "vitorias": 7, "derrotas": 4, "empates": 0, "aproveitamento": 0.636,
+              "atras": 3, "naConferencia": "4-3", "naDivisao": "2-2", "sequencia": 1 }]
+  }
+}
+```
 
-A NFL usa uma escada bem mais longa (jogos em comum, campanha na conferência, ranking de
-pontos marcados e sofridos, e mais critérios até o sorteio). Para acompanhar a corrida a
-aproximação acima acerta na esmagadora maioria dos casos, mas **pode divergir do seeding
-oficial em empates finos, especialmente no fim da temporada.** Quando a diferença importar
-de verdade, a fonte é a classificação oficial da NFL.
+Guardamos a conferência inteira, não só os sete classificados, porque o painel usa a mesma
+lista para dizer "6º da AFC" ao lado de qualquer time da grade. Cortar em sete obrigaria o
+painel a manter uma segunda ordenação — a nossa, aproximada — que é exatamente o que este
+arquivo existe para evitar.
+
+O arquivo **não** monta o chaveamento. Os confrontos saem da aritmética da NFL sobre os
+seeds e, assim que houver jogo de playoff com times definidos em `temporada.json`, dos
+jogos reais. Isso é decisão de exibição e mora no painel; duplicar a regra nos dois lados é
+como elas se desencontram.
+
+## Classificação: o que é oficial e o que é nosso
+
+**Seeding é oficial.** Vem de `playoffs.json`, com os desempates da NFL já resolvidos pela
+ESPN — confronto direto, jogos em comum, campanha na conferência e o resto da escada.
+
+**Campanha na divisão, saldo e a tabela da AFC Norte** continuam calculados a partir de
+`temporada.json`, considerando só jogos com `estado: "final"` e `fase: "regular"`. São
+números de leitura, não de desempate, então a diferença não aparece.
+
+Existe ainda a ordenação local (`seedsDaConferencia` em `app.js`), com desempate
+aproximado: **aproveitamento → confronto direto → campanha na divisão → saldo**. Ela é só
+rede de proteção — entra em cena se `playoffs.json` faltar, para o painel não quebrar. Até
+a v0.7.x ela era a fonte do seeding e podia divergir do oficial em empates finos.
 
 ## Um logo, um lugar
 

@@ -36,6 +36,12 @@ O projeto resolve os três separando em camadas.
    └─────────────────────────────────────────────────────────┘
                               ↓
    ┌─────────────────────────────────────────────────────────┐
+   │ 2b. SEEDS DE PLAYOFF          scripts/sync-playoffs.mjs  │
+   │    ESPN (campo playoffSeed) → dados/playoffs.json        │
+   │    Copiado, nunca calculado: o desempate é da NFL.       │
+   └─────────────────────────────────────────────────────────┘
+                              ↓
+   ┌─────────────────────────────────────────────────────────┐
    │ 3. VALIDAÇÃO                      scripts/validar.mjs    │
    │    Portão obrigatório. Roda no CI e antes de todo commit.│
    └─────────────────────────────────────────────────────────┘

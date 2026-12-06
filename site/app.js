@@ -23,7 +23,7 @@ const buscarDados = (arquivo, padrao) =>
     .then(r => r.json())
     .catch(e => { if (padrao === undefined) throw e; return padrao; });
 
-const [temporada, times, canais, emissoras, pacotes, conferencias, gradeBr, mudancas] = await Promise.all([
+const [temporada, times, canais, emissoras, pacotes, conferencias, gradeBr, mudancas, playoffs] = await Promise.all([
   buscarDados("temporada.json"),
   buscarDados("times.json"),
   buscarDados("canais.json"),
@@ -31,7 +31,8 @@ const [temporada, times, canais, emissoras, pacotes, conferencias, gradeBr, muda
   buscarDados("pacotes.json"),
   buscarDados("conferencias.json"),
   buscarDados("canais-br.json"),
-  buscarDados("mudancas.json", { entradas: [] })
+  buscarDados("mudancas.json", { entradas: [] }),
+  buscarDados("playoffs.json", null)
 ]);
 
 const JOGOS = temporada.semanas.flatMap(s => s.jogos);
@@ -212,7 +213,21 @@ function seedsDaConferencia(conf) {
   return [...campeoes, ...resto];
 }
 
-const SEEDS = { AFC: seedsDaConferencia("AFC"), NFC: seedsDaConferencia("NFC") };
+/* A ordenação acima é nossa e aproximada: a NFL desempata por confronto direto,
+   campanha na divisão, campanha na conferência e mais uma dúzia de critérios. A ESPN
+   publica o seed já resolvido em playoffs.json — então o oficial manda, e o cálculo
+   local só entra se o arquivo faltar (painel nunca quebra por falta de dado). */
+const SEEDS = (() => {
+  const r = {};
+  for (const conf of ["AFC", "NFC"]) {
+    const oficial = playoffs?.conferencias?.[conf];
+    r[conf] = oficial?.length
+      ? oficial.map(x => ({ ...x, cartaz: `${x.vitorias}-${x.derrotas}${x.empates ? "-" + x.empates : ""}`, oficial: true }))
+      : seedsDaConferencia(conf);
+  }
+  return r;
+})();
+const SEED_OFICIAL = !!playoffs?.conferencias?.AFC?.length;
 const MEU_SEED = SEEDS[MINHA_CONF].findIndex(x => x.sigla === ME) + 1;
 
 /* ---------- meus jogos --------------------------------------------------- */
@@ -368,6 +383,163 @@ function liderancasDaConferencia(conf) {
   $("#deOlho").innerHTML = interessa.map(j => `
     <li>${escudo(j.visitante)} ${time(j.visitante).apelido} <span style="color:var(--texto3)">@</span>
         ${escudo(j.mandante)} ${time(j.mandante).apelido}</li>`).join("");
+})();
+
+
+/* ---------- mapa dos playoffs -------------------------------------------- */
+/* Mapa e tabela mostram os MESMOS seeds; muda a pergunta que respondem. A tabela diz
+   "6º lugar"; o mapa diz que 6º lugar é ir a Kansas City na primeira rodada. Por isso
+   convivem no mesmo bloco, trocados por um seletor — trocar de aba na página inteira
+   faria o leitor perder o rolamento e esconderia o mapa atrás de um clique.
+
+   Enquanto a ESPN não preenche os confrontos, o mapa é projeção: a aritmética da NFL
+   sobre os seeds de hoje (2x7, 3x6, 4x5; o 1º descansa). Assim que existirem jogos de
+   playoff com times definidos, os jogos reais substituem a projeção rodada a rodada.
+   A geometria é de chave: cada caixa nasce no vão entre as duas que a alimentam, o que
+   é o que garante que nenhuma encoste na outra por mais que as colunas se sobreponham. */
+
+const JOGOS_PLAYOFF = JOGOS.filter(j => j.fase === "playoffs");
+const HA_PLAYOFF_DEFINIDO = JOGOS_PLAYOFF.some(j => !j.aDefinir);
+const seedDe = sig => SEEDS[times[sig]?.conferencia]?.find(x => x.sigla === sig)?.seed ?? null;
+const classificados = conf => SEEDS[conf].slice(0, playoffs?.vagasPorConferencia || 7);
+
+/** "16 a 18/01" — o período da rodada, usado nas caixas que ainda não têm jogo. */
+function periodoDaRodada(numero) {
+  const s = temporada.semanas.find(x => x.fase === "playoffs" && x.numero === numero);
+  if (!s) return "";
+  const d = iso => new Date(iso).toLocaleDateString("pt-BR", { timeZone: FUSO, day: "2-digit", month: "2-digit" });
+  const a = d(s.inicio), b = d(s.fim);
+  if (a === b) return a;
+  // Mesmo mês não precisa aparecer duas vezes: "16 a 18/01" cabe onde "16/01 a 18/01" aperta.
+  return a.slice(3) === b.slice(3) ? `${a.slice(0, 2)} a ${b}` : `${a} a ${b}`;
+}
+
+/** Jogos já com times definidos, por rodada e conferência, na ordem do chaveamento. */
+function reaisDaRodada(numero, conf) {
+  return JOGOS_PLAYOFF
+    .filter(j => j.semana === numero && !j.aDefinir)
+    .filter(j => !conf || times[j.mandante]?.conferencia === conf)
+    .sort((a, b) => (seedDe(a.mandante) ?? 99) - (seedDe(b.mandante) ?? 99));
+}
+
+function linhaMapa(sig, seed, pts, venceu, perdeu) {
+  if (!sig) return `<div class="mp-t vazio"><span class="sd"></span><span class="lg"></span>
+    <span class="nm">a definir</span><span class="rc"></span><span class="pt"></span></div>`;
+  const t = SEEDS[times[sig]?.conferencia]?.find(x => x.sigla === sig);
+  return `<div class="mp-t ${venceu ? "v" : ""} ${perdeu ? "p" : ""}">
+    <span class="sd">${seed ?? ""}</span><span class="lg">${escudo(sig)}</span>
+    <span class="nm">${time(sig).apelido}</span><span class="rc">${t?.cartaz || ""}</span>
+    <span class="pt">${pts ?? ""}</span></div>`;
+}
+
+/** Uma caixa do chaveamento: jogo real quando existe, projeção quando não. */
+function caixaMapa({ jogo, visitante, mandante, rotulo, numero, bye }) {
+  const fim = jogo && estadoVisual(jogo) === "final" && jogo.placar;
+  const pv = fim ? jogo.placar.visitante : null, pm = fim ? jogo.placar.mandante : null;
+  const v = jogo && !jogo.aDefinir ? jogo.visitante : visitante;
+  const m = jogo && !jogo.aDefinir ? jogo.mandante : mandante;
+  const br = jogo ? brDe(jogo) : null;
+
+  const quando = jogo && !jogo.horarioAConfirmar
+    ? `${new Date(jogo.kickoff).toLocaleDateString("pt-BR", { timeZone: FUSO, day: "2-digit", month: "2-digit" })} · ${hora(jogo.kickoff)}`
+    : periodoDaRodada(numero);
+
+  const canaisBr = (br?.canais || []).map(selo).join("");
+  const eua = (jogo?.emissoras || []).map(seloEua).join("");
+  const rodape = bye ? "" : `<div class="mp-tv">
+      ${canaisBr || eua ? canaisBr + eua : `<span class="mp-tbd">canal a definir</span>`}
+      <span class="qd">${quando}</span></div>`;
+
+  return `<div class="mp-jg ${bye ? "bye" : ""} ${fim ? "fim" : ""}">
+    ${rotulo ? `<div class="mp-top">${rotulo}</div>` : ""}
+    ${bye ? linhaMapa(m, seedDe(m)) : linhaMapa(v, seedDe(v), pv, fim && pv > pm, fim && pv < pm) +
+                                      linhaMapa(m, seedDe(m), pm, fim && pm > pv, fim && pm < pv)}
+    ${rodape}</div>`;
+}
+
+/** As três colunas de uma conferência, cada uma já na ordem de cima para baixo. */
+function colunasDaConferencia(conf) {
+  const cl = classificados(conf);
+  const sig = n => cl.find(x => x.seed === n)?.sigla || null;
+
+  const reaisWc = reaisDaRodada(1, conf);
+  const wc = [[2, 7], [3, 6], [4, 5]].map(([casa, fora], i) => {
+    const jogo = reaisWc[i] || null;
+    return caixaMapa({ jogo, visitante: sig(fora), mandante: sig(casa), numero: 1 });
+  });
+  const bye = caixaMapa({ bye: true, mandante: sig(1), rotulo: "Semana de descanso", numero: 1 });
+
+  const reaisDiv = reaisDaRodada(2, conf);
+  const div = [0, 1].map(i => caixaMapa({ jogo: reaisDiv[i] || null, numero: 2 }));
+  const cf = [caixaMapa({ jogo: reaisDaRodada(3, conf)[0] || null, numero: 3 })];
+
+  return { wc: [bye, ...wc], div, cf };
+}
+
+function montarMapa() {
+  const A = colunasDaConferencia("AFC"), N = colunasDaConferencia("NFC");
+  const sb = caixaMapa({ jogo: reaisDaRodada(4, null)[0] || null, numero: 4 });
+  return `
+  <div class="mp-cab">
+    <span>Wild Card</span><span class="av">Divisional</span><span class="av2">Conferência</span>
+    <span class="sb"></span>
+    <span class="av2-d">Conferência</span><span class="av-d">Divisional</span><span>Wild Card</span>
+  </div>
+  <div class="mp">
+    <div class="mp-col r1"><div class="mp-rot">AFC · Wild Card</div>${A.wc.join("")}</div>
+    <div class="mp-col r2 av"><div class="mp-rot">AFC · Divisional</div>${A.div.join("")}</div>
+    <div class="mp-col r3 av2"><div class="mp-rot">AFC · Final de Conferência</div>${A.cf.join("")}</div>
+    <div class="mp-col sb"><div class="mp-rot">Super Bowl</div>
+      <div class="mp-sb"><div class="mp-sb-t">Super Bowl LXI</div>${sb}</div></div>
+    <div class="mp-col r3 av2-d"><div class="mp-rot">NFC · Final de Conferência</div>${N.cf.join("")}</div>
+    <div class="mp-col r2 av-d"><div class="mp-rot">NFC · Divisional</div>${N.div.join("")}</div>
+    <div class="mp-col r1"><div class="mp-rot">NFC · Wild Card</div>${N.wc.join("")}</div>
+  </div>
+  <div class="foras">
+    ${["AFC", "NFC"].map((c, i) => `
+      <div class="fora-bl ${i ? "dir" : ""}">
+        <div class="fora-cab">${i ? "" : logoConf(c)}<h3>${c} — primeiros de fora</h3>${i ? logoConf(c) : ""}</div>
+        <div class="fora-ch">${SEEDS[c].slice(playoffs?.vagasPorConferencia || 7, (playoffs?.vagasPorConferencia || 7) + 2)
+          .map(t => `<span class="bl">${escudo(t.sigla)}${time(t.sigla).apelido}
+            <b>${t.cartaz}</b><i>${t.seed}º</i></span>`).join("")}</div>
+      </div>`).join("")}
+  </div>`;
+}
+
+const logoConf = c => conferencias[c]?.logo
+  ? `<img src="${conferencias[c].logo}" alt="${c}" onerror="this.remove()">` : "";
+
+/* O padrão segue o calendário: até existir jogo de playoff definido, a briga pela 7ª
+   vaga é o que importa e a tabela conta melhor. A escolha manual é lembrada, mas só
+   dentro da fase — quando os playoffs começam de fato, o padrão volta a valer. */
+(function visoesDosPlayoffs() {
+  const CHAVE = "dcnfl:visao-playoffs";
+  const fase = HA_PLAYOFF_DEFINIDO ? "playoffs" : "regular";
+  const padrao = HA_PLAYOFF_DEFINIDO ? "mapa" : "tabela";
+  let salvo = null;
+  try { salvo = JSON.parse(localStorage.getItem(CHAVE) || "null"); } catch { /* storage bloqueado */ }
+
+  const alvoTabela = $("#playoffsTabela"), alvoMapa = $("#playoffsMapa");
+  const botoes = [...document.querySelectorAll("#playoffsVisoes [data-visao]")];
+  let montado = false;
+
+  function pinta(visao) {
+    if (visao === "mapa" && !montado) { alvoMapa.innerHTML = montarMapa(); montado = true; }
+    alvoTabela.hidden = visao === "mapa";
+    alvoMapa.hidden = visao !== "mapa";
+    for (const b of botoes) b.setAttribute("aria-selected", String(b.dataset.visao === visao));
+    $("#playoffsSub").textContent = visao === "mapa"
+      ? (HA_PLAYOFF_DEFINIDO
+          ? "Chaveamento real, preenchido a cada rodada. Seeds oficiais da ESPN."
+          : "Como ficaria o chaveamento se os playoffs começassem hoje. Seeds oficiais da ESPN.")
+      : (SEED_OFICIAL
+          ? "Classificação e seeds oficiais da ESPN, com todos os critérios de desempate da NFL aplicados."
+          : "Calculado a partir dos jogos já encerrados — critérios de desempate simplificados.");
+    try { localStorage.setItem(CHAVE, JSON.stringify({ fase, visao })); } catch { /* idem */ }
+  }
+
+  for (const b of botoes) b.addEventListener("click", () => pinta(b.dataset.visao));
+  pinta(salvo?.fase === fase ? salvo.visao : padrao);
 })();
 
 /* ---------- grade da rodada ---------------------------------------------- */
