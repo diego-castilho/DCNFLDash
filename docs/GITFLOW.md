@@ -1,42 +1,66 @@
-# Gitflow
+# Fluxo de trabalho
 
-## Branches de longa vida
+## Por que não tem `develop`
 
-- **`main`** — o que está publicado. Todo push aqui dispara a publicação no Pages.
-- **`develop`** — integração. Toda feature nasce e volta para cá.
+O projeto nasceu com gitflow completo: `main`, `develop`, e toda feature nascendo e
+voltando para `develop`. Isso foi aposentado na v0.8.1, por um motivo concreto.
 
-## Branches de trabalho
+Gitflow existe para coordenar **várias pessoas** entregando em **janelas de release**.
+Aqui é uma pessoa, a publicação é contínua (todo push em `main` vai ao ar em dois minutos)
+e um bot commita dados em `main` a cada 30 minutos. Nesse arranjo `develop` não integrava
+nada: ela só acumulava o atraso em relação a `main` e, a cada merge de volta, arrastava
+dezenas de commits de dados que não tinham nada a ver com o código.
 
-| Prefixo | Para quê | Sai de | Volta para |
-|---|---|---|---|
-| `feature/` | funcionalidade nova | `develop` | `develop` |
-| `fix/` | correção que não é urgente | `develop` | `develop` |
-| `hotfix/` | painel publicado quebrado | `main` | `main` **e** `develop` |
-| `release/` | preparo de versão (só se precisar de ajuste) | `develop` | `main` e `develop` |
+Foi assim que a branch travou de vez: a ruleset exige assinatura verificada e um commit
+antigo do bot — anterior ao PR #1, que fez o bot commitar pela API — não tinha assinatura.
+Ele já estava em `main` havia semanas, mas era novo para `develop`, e o push era recusado.
+Em vez de abrir exceção na regra de assinatura para contornar uma branch que não servia
+para nada, a branch saiu.
 
-Merge sempre com `--no-ff`, para que o histórico mostre onde cada trabalho começou e
-terminou:
+## O fluxo
+
+```
+main ──────●───────────────●──────────────●────────  publica a cada push
+            \             /\             /
+             ●──●──●─────●  ●──●────────●
+             feature/mapa-playoffs  fix/rotulo-super-bowl
+```
+
+| Prefixo | Para quê |
+|---|---|
+| `feature/` | funcionalidade nova |
+| `fix/` | correção |
+| `hotfix/` | painel publicado quebrado — mesma coisa, nome só para achar no histórico |
+
+Sai de `main`, volta para `main` com `--no-ff`, para que o histórico continue mostrando
+onde cada trabalho começou e terminou:
 
 ```bash
-git checkout develop
+git checkout main && git pull
 git checkout -b feature/radar-de-transmissao
 # ... trabalho ...
-git checkout develop && git merge --no-ff feature/radar-de-transmissao
-git checkout main && git merge --no-ff develop && git tag -a v0.3.0 -m "..."
-git push origin main develop --tags
+npm run validar                      # tem que passar
+git checkout main
+git merge --no-ff feature/radar-de-transmissao
+git tag -a v0.9.0 -m "..."
+git push origin main --tags
 ```
+
+Para trabalho que vale revisão antes de ir ao ar, o mesmo caminho via PR:
+`gh pr create --base main`. O validador roda no PR.
 
 ## A exceção: commits de dados
 
 O sync automático commita **direto em `main`**, sem branch e sem PR.
 
-Isso é deliberado. `dados/temporada.json` é conteúdo, não código: ele não tem revisão
-humana possível (é transcrição de API) e precisa chegar ao painel em minutos, não em ciclos
-de revisão. A proteção contra dado ruim não é o PR, é o `scripts/validar.mjs` que roda
-antes do commit — se reprova, nada é commitado.
+Isso é deliberado. `dados/temporada.json` é conteúdo, não código: não tem revisão humana
+possível (é transcrição de API) e precisa chegar ao painel em minutos. A proteção contra
+dado ruim não é o PR, é o `scripts/validar.mjs` que roda antes do commit — se reprova,
+nada é commitado.
 
 Esses commits são identificáveis pelo autor `dcnfldash-bot` e pelo assunto
-`dados: sync ESPN — …`.
+`dados: sync ESPN — …`, e são assinados porque o bot grava pela API do GitHub, não pelo
+`git push` (ver PR #1 — foi a correção que fez a ruleset parar de recusá-los).
 
 Mudança de **código** nunca segue esse caminho, nem quando é de uma linha.
 
@@ -72,5 +96,4 @@ npm run validar    # tem que passar
 npm run servir     # abrir e olhar: o painel ainda faz sentido?
 ```
 
-O CI roda o validador em todo push e PR nas duas branches de longa vida, mas rodar antes
-evita descobrir no vermelho.
+O CI roda o validador em todo push e PR, mas rodar antes evita descobrir no vermelho.

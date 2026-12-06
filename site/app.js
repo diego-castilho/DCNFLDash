@@ -228,6 +228,18 @@ const SEEDS = (() => {
   return r;
 })();
 const SEED_OFICIAL = !!playoffs?.conferencias?.AFC?.length;
+
+/* Os selos da tabela oficial da NFL, como a ESPN os manda. Nada é deduzido aqui: se o
+   campo não veio, não há selo — o que acontece até alguém garantir algo em dezembro. */
+const SITUACAO = {
+  "*": { rot: "1º", titulo: "Melhor campanha da conferência garantida", classe: "top" },
+  z:   { rot: "Div", titulo: "Divisão garantida", classe: "top" },
+  y:   { rot: "WC", titulo: "Wild card garantido", classe: "dentro" },
+  x:   { rot: "Vaga", titulo: "Vaga nos playoffs garantida", classe: "dentro" },
+  e:   { rot: "Fora", titulo: "Eliminado dos playoffs", classe: "fora" }
+};
+const seloSituacao = s => SITUACAO[s]
+  ? `<span class="sit ${SITUACAO[s].classe}" title="${SITUACAO[s].titulo}">${SITUACAO[s].rot}</span>` : "";
 const MEU_SEED = SEEDS[MINHA_CONF].findIndex(x => x.sigla === ME) + 1;
 
 /* ---------- meus jogos --------------------------------------------------- */
@@ -313,9 +325,16 @@ function situacao(j) {
   const fora = MEUS.filter(j => situacao(j).classe === "fora").length;
   const pendentes = MEUS.filter(j => ["risco", "duvida"].includes(situacao(j).classe)).length;
 
+  // Enquanto a ESPN não declara nada, "hoje" é a palavra honesta: a posição muda a cada
+  // rodada. Quando ela declara, o cartão passa a dizer o que foi declarado.
+  const rotuloDaPosicao = () => {
+    const s = SEEDS[MINHA_CONF]?.find(x => x.sigla === ME)?.situacao;
+    return s && SITUACAO[s] ? `na AFC · ${SITUACAO[s].titulo.toLowerCase()}` : "posição na AFC hoje";
+  };
+
   $("#numeros").innerHTML = `
     <div class="num"><b>${meu.cartaz}</b><span>campanha na temporada</span></div>
-    <div class="num"><b class="neutro">${MEU_SEED ? MEU_SEED + "º" : "—"}</b><span>posição na AFC hoje</span></div>
+    <div class="num"><b class="neutro">${MEU_SEED ? MEU_SEED + "º" : "—"}</b><span>${rotuloDaPosicao()}</span></div>
     <div class="num"><b class="bom">${comTv}</b><span>jogos confirmados na TV brasileira</span></div>
     <div class="num"><b class="${fora ? "mau" : ""}">${fora}</b><span>já ficaram fora da TV brasileira</span></div>
     <div class="num"><b>${pendentes}</b><span>ainda dependem da escolha da rodada</span></div>
@@ -342,7 +361,7 @@ function listaSeeds(conf) {
   return SEEDS[conf].slice(0, 10).map((x, i) => `
     <li class="${x.sigla === ME ? "pit" : ""} ${i === 7 ? "corte" : ""}">
       ${escudo(x.sigla)} <span class="tn">${time(x.sigla).apelido}</span>
-      <span class="rec">${x.cartaz}</span>
+      ${seloSituacao(x.situacao)}<span class="rec">${x.cartaz}</span>
     </li>`).join("");
 }
 
@@ -501,7 +520,7 @@ function montarMapa() {
         <div class="fora-cab">${i ? "" : logoConf(c)}<h3>${c} — primeiros de fora</h3>${i ? logoConf(c) : ""}</div>
         <div class="fora-ch">${SEEDS[c].slice(playoffs?.vagasPorConferencia || 7, (playoffs?.vagasPorConferencia || 7) + 2)
           .map(t => `<span class="bl">${escudo(t.sigla)}${time(t.sigla).apelido}
-            <b>${t.cartaz}</b><i>${t.seed}º</i></span>`).join("")}</div>
+            <b>${t.cartaz}</b>${seloSituacao(t.situacao) || `<i>${t.seed}º</i>`}</span>`).join("")}</div>
       </div>`).join("")}
   </div>`;
 }

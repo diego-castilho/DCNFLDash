@@ -15,7 +15,8 @@
         "atras": 0,
         "naConferencia": "7-1",
         "naDivisao": "2-1",
-        "sequencia": 7
+        "sequencia": 7,
+        "situacao": null
       },
       {
         "sigla": "KC",
@@ -29,7 +30,8 @@
         "atras": 1.5,
         "naConferencia": "6-2",
         "naDivisao": "3-1",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "JAX",
@@ -43,7 +45,8 @@
         "atras": 2,
         "naConferencia": "7-2",
         "naDivisao": "3-1",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "CIN",
@@ -57,7 +60,8 @@
         "atras": 2,
         "naConferencia": "5-2",
         "naDivisao": "2-1",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "DEN",
@@ -71,7 +75,8 @@
         "atras": 2,
         "naConferencia": "4-2",
         "naDivisao": "3-1",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "PIT",
@@ -85,7 +90,8 @@
         "atras": 3,
         "naConferencia": "4-3",
         "naDivisao": "2-2",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "NE",
@@ -99,7 +105,8 @@
         "atras": 4,
         "naConferencia": "6-1",
         "naDivisao": "3-0",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "CLE",
@@ -113,7 +120,8 @@
         "atras": 4,
         "naConferencia": "4-4",
         "naDivisao": "2-1",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "HOU",
@@ -127,7 +135,8 @@
         "atras": 5,
         "naConferencia": "5-4",
         "naDivisao": "3-1",
-        "sequencia": 2
+        "sequencia": 2,
+        "situacao": null
       },
       {
         "sigla": "LV",
@@ -141,7 +150,8 @@
         "atras": 5.5,
         "naConferencia": "4-4",
         "naDivisao": "1-2",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "NYJ",
@@ -155,7 +165,8 @@
         "atras": 6.5,
         "naConferencia": "4-5",
         "naDivisao": "1-3",
-        "sequencia": 2
+        "sequencia": 2,
+        "situacao": null
       },
       {
         "sigla": "BAL",
@@ -169,7 +180,8 @@
         "atras": 6.5,
         "naConferencia": "2-6",
         "naDivisao": "0-2",
-        "sequencia": -7
+        "sequencia": -7,
+        "situacao": null
       },
       {
         "sigla": "IND",
@@ -183,7 +195,8 @@
         "atras": 7.5,
         "naConferencia": "2-6",
         "naDivisao": "1-3",
-        "sequencia": -2
+        "sequencia": -2,
+        "situacao": null
       },
       {
         "sigla": "MIA",
@@ -197,7 +210,8 @@
         "atras": 9,
         "naConferencia": "1-7",
         "naDivisao": "1-3",
-        "sequencia": -5
+        "sequencia": -5,
+        "situacao": null
       },
       {
         "sigla": "LAC",
@@ -211,7 +225,8 @@
         "atras": 9,
         "naConferencia": "1-7",
         "naDivisao": "0-3",
-        "sequencia": -2
+        "sequencia": -2,
+        "situacao": null
       },
       {
         "sigla": "TEN",
@@ -225,7 +240,8 @@
         "atras": 9,
         "naConferencia": "1-7",
         "naDivisao": "1-3",
-        "sequencia": -5
+        "sequencia": -5,
+        "situacao": null
       }
     ],
     "NFC": [
@@ -241,7 +257,8 @@
         "atras": 0,
         "naConferencia": "7-1",
         "naDivisao": "4-0",
-        "sequencia": 4
+        "sequencia": 4,
+        "situacao": null
       },
       {
         "sigla": "CHI",
@@ -255,7 +272,8 @@
         "atras": 1,
         "naConferencia": "7-2",
         "naDivisao": "1-2",
-        "sequencia": 6
+        "sequencia": 6,
+        "situacao": null
       },
       {
         "sigla": "NYG",
@@ -269,7 +287,8 @@
         "atras": 2.5,
         "naConferencia": "3-3-1",
         "naDivisao": "2-1-1",
-        "sequencia": 2
+        "sequencia": 2,
+        "situacao": null
       },
       {
         "sigla": "CAR",
@@ -283,7 +302,8 @@
         "atras": 4,
         "naConferencia": "5-3",
         "naDivisao": "3-1",
-        "sequencia": 3
+        "sequencia": 3,
+        "situacao": null
       },
       {
         "sigla": "DET",
@@ -297,7 +317,8 @@
         "atras": 2,
         "naConferencia": "5-2",
         "naDivisao": "2-1",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "MIN",
@@ -311,7 +332,8 @@
         "atras": 2,
         "naConferencia": "6-2",
         "naDivisao": "3-1",
-        "sequencia": 1
+        "sequencia": 1,
+        "situacao": null
       },
       {
         "sigla": "LAR",
@@ -325,7 +347,8 @@
         "atras": 3.5,
         "naConferencia": "5-2",
         "naDivisao": "1-2",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "GB",
@@ -339,7 +362,8 @@
         "atras": 4,
         "naConferencia": "4-5",
         "naDivisao": "1-3",
-        "sequencia": -2
+        "sequencia": -2,
+        "situacao": null
       },
       {
         "sigla": "SEA",
@@ -353,7 +377,8 @@
         "atras": 4,
         "naConferencia": "2-4",
         "naDivisao": "2-2",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "WAS",
@@ -367,7 +392,8 @@
         "atras": 4.5,
         "naConferencia": "4-4-1",
         "naDivisao": "2-2-1",
-        "sequencia": 3
+        "sequencia": 3,
+        "situacao": null
       },
       {
         "sigla": "DAL",
@@ -381,7 +407,8 @@
         "atras": 5.5,
         "naConferencia": "2-6",
         "naDivisao": "2-2",
-        "sequencia": -1
+        "sequencia": -1,
+        "situacao": null
       },
       {
         "sigla": "PHI",
@@ -395,7 +422,8 @@
         "atras": 6,
         "naConferencia": "2-6",
         "naDivisao": "2-3",
-        "sequencia": 2
+        "sequencia": 2,
+        "situacao": null
       },
       {
         "sigla": "TB",
@@ -409,7 +437,8 @@
         "atras": 7,
         "naConferencia": "3-5",
         "naDivisao": "2-1",
-        "sequencia": -3
+        "sequencia": -3,
+        "situacao": null
       },
       {
         "sigla": "ATL",
@@ -423,7 +452,8 @@
         "atras": 7,
         "naConferencia": "3-4",
         "naDivisao": "1-2",
-        "sequencia": -4
+        "sequencia": -4,
+        "situacao": null
       },
       {
         "sigla": "NO",
@@ -437,7 +467,8 @@
         "atras": 7,
         "naConferencia": "1-5",
         "naDivisao": "0-2",
-        "sequencia": -3
+        "sequencia": -3,
+        "situacao": null
       },
       {
         "sigla": "ARI",
@@ -451,11 +482,12 @@
         "atras": 7.5,
         "naConferencia": "2-7",
         "naDivisao": "1-4",
-        "sequencia": -4
+        "sequencia": -4,
+        "situacao": null
       }
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-06T03:22:47.295Z",
+  "atualizadoEm": "2026-12-06T03:44:37.231Z",
   "verificadoEm": "2026-12-06"
 }

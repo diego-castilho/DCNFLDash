@@ -546,3 +546,16 @@ img{max-width:100%}
   .fora-bl.dir .fora-cab,.fora-bl.dir .fora-ch{justify-content:flex-start}
   .fora-bl.dir .fora-cab{flex-direction:row-reverse;justify-content:flex-end}
 }
+
+/* Selo de situação na tabela — os mesmos símbolos da tabela oficial da NFL, por extenso.
+   Só aparece quando a ESPN declara; nada é deduzido pelo painel. */
+.sit{font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;
+  border-radius:5px;padding:2px 5px;line-height:1.3;white-space:nowrap}
+.sit.top{background:#3A2E0C;color:var(--ouro)}
+.sit.dentro{background:#0E3324;color:var(--verde)}
+.sit.fora{background:#331617;color:var(--vermelho)}
+/* O selo encosta no cartaz, à direita: com margin-left:auto nos dois, o flex divide a
+   sobra e o selo flutua no meio, mudando de lugar conforme o tamanho do nome. */
+.seeds .sit{margin-left:auto}
+.seeds .sit + .rec{margin-left:0}
+.fora-ch .bl .sit{margin-left:0}
