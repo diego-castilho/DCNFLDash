@@ -102,7 +102,21 @@
   por tentativa, que passou a responder 404, e falhava com "No artifacts named github-pages"
   mesmo com o upload bem-sucedido. Todas as actions foram para a versão atual.
 
-## Próximo — v0.8.0
+## Pronto — v0.8.0
+
+- **Mapa dos playoffs**, com a geometria de chave da NFL: cada caixa nasce no vão entre as
+  duas que a alimentam, o que permite as colunas se sobreporem em um terço da largura sem
+  nenhuma encostar na outra. Conferência ganhou coluna própria depois da Divisional.
+- **Seeds oficiais da ESPN** (`playoffSeed`), substituindo a nossa ordenação aproximada em
+  todo o painel — inclusive no "6º" que aparece ao lado dos times na grade.
+- **Tabela e mapa no mesmo bloco**, trocados por um seletor. A troca acontece dentro do
+  bloco: a página não rola, não pisca e ninguém perde onde estava. O padrão segue o
+  calendário (tabela até existir jogo de playoff definido, mapa depois) e a escolha manual
+  é lembrada dentro da fase.
+- **Super Bowl deixou de se chamar Pro Bowl.** O rótulo da semana 4 dos playoffs agora é
+  confirmado pela manchete da ESPN, não pelo número da semana.
+
+## Próximo — v0.9.0
 
 **Pós-jogo do Steelers.** Box score resumido do último jogo — jardas, turnovers, líderes de
 passe, corrida e recepção — a partir do endpoint `summary` da ESPN. É a melhoria que tira o

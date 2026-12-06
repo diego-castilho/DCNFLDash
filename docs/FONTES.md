@@ -28,6 +28,33 @@ Campos que importam e não são óbvios:
 - `competitions[0].broadcasts[0].names` — a emissora nos EUA. Vira chave do catálogo em
   `dados/emissoras-eua.json` e também alimenta a detecção de TNF/SNF/MNF.
 
+## Seeds de playoff
+
+**ESPN standings API** — `site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026`
+
+Devolve as duas conferências com 16 times cada e, em `stats`, o campo **`playoffSeed`**
+já resolvido — ou seja, com os desempates da NFL aplicados. É por isso que este arquivo
+existe: o painel sabe ordenar por aproveitamento, mas não sabe desempatar por confronto
+direto, jogos em comum e campanha na conferência. Seed errado desenha chaveamento errado
+com cara de certo.
+
+A regra aqui é a mesma da ingestão de placares: **copiamos, não calculamos.** O que o
+painel ainda faz sozinho é a aritmética do chaveamento (2x7, 3x6, 4x5, o 1º descansa),
+que é regra pública e não tem desempate.
+
+Outros campos aproveitados: `gamesBehind`, `vs. Conf.`, `vs. Div.` e `streak`.
+
+O endpoint **não** traz selo de classificação garantida (`note` vem nulo), então
+"clinched" ainda não existe no painel.
+
+### A armadilha da numeração dos playoffs
+
+O `seasontype=3` numera as semanas sem reservar lugar para o Pro Bowl, e a numeração já
+mudou entre temporadas. Em 2026 a semana 4 é o **Super Bowl LXI** (14/02, SoFi Stadium) —
+o painel chamou de "Pro Bowl" por um tempo porque confiava só no número. Hoje o rótulo é
+confirmado pela manchete que a própria ESPN manda em `notes[0].headline`, e o mapa por
+número é só o palpite inicial. São 13 jogos de playoff e nenhum Pro Bowl no feed.
+
 ## Grade brasileira
 
 **Agenda do ge** — `https://ge.globo.com/agenda/`

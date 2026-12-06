@@ -2,3 +2,7 @@ node_modules/
 .DS_Store
 _site/
 *.log
+
+# Maquetes de layout feitas no chat, fora do fluxo do painel
+previa-*.html
+Claude outputs/
