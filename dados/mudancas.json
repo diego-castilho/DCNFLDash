@@ -1,6 +1,95 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-07T04:01:57.340Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873104",
+          "jogo": "PHI @ ARI",
+          "rotulo": "Semana 13",
+          "placar": "38 x 39"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873103",
+          "jogo": "MIA @ DEN",
+          "rotulo": "Semana 13",
+          "placar": "10 x 41"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873106",
+          "jogo": "CAR @ MIN",
+          "rotulo": "Semana 13",
+          "placar": "17 x 30"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873105",
+          "jogo": "BUF @ NE",
+          "rotulo": "Semana 13",
+          "placar": "24 x 26"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-06T22:59:29.063Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873098",
+          "jogo": "DET @ ATL",
+          "rotulo": "Semana 13",
+          "placar": "20 x 12"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873100",
+          "jogo": "JAX @ CHI",
+          "rotulo": "Semana 13",
+          "placar": "9 x 27"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873097",
+          "jogo": "CIN @ CLE",
+          "rotulo": "Semana 13",
+          "placar": "10 x 27"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873099",
+          "jogo": "GB @ NO",
+          "rotulo": "Semana 13",
+          "placar": "33 x 20"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873095",
+          "jogo": "SF @ NYG",
+          "rotulo": "Semana 13",
+          "placar": "33 x 23"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873101",
+          "jogo": "LAC @ TB",
+          "rotulo": "Semana 13",
+          "placar": "12 x 20"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873102",
+          "jogo": "WAS @ TEN",
+          "rotulo": "Semana 13",
+          "placar": "20 x 27"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-05T09:20:00.053Z",
       "origem": "sync-grade-br",
       "mudancas": [

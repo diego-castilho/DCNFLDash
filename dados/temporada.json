@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-06T03:20:00.136Z",
-  "verificadoEm": "2026-12-06",
+  "atualizadoEm": "2026-12-07T04:01:57.337Z",
+  "verificadoEm": "2026-12-07",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -5357,8 +5357,11 @@
           "mandante": "ATL",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 12
+          },
           "parcial": null,
           "local": {
             "estadio": "Mercedes-Benz Stadium",
@@ -5383,8 +5386,11 @@
           "mandante": "CHI",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 9,
+            "mandante": 27
+          },
           "parcial": null,
           "local": {
             "estadio": "Soldier Field",
@@ -5409,8 +5415,11 @@
           "mandante": "CLE",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 10,
+            "mandante": 27
+          },
           "parcial": null,
           "local": {
             "estadio": "Huntington Bank Field",
@@ -5435,8 +5444,11 @@
           "mandante": "NO",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 33,
+            "mandante": 20
+          },
           "parcial": null,
           "local": {
             "estadio": "Caesars Superdome",
@@ -5461,8 +5473,11 @@
           "mandante": "NYG",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 33,
+            "mandante": 23
+          },
           "parcial": null,
           "local": {
             "estadio": "MetLife Stadium",
@@ -5487,8 +5502,11 @@
           "mandante": "TB",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 12,
+            "mandante": 20
+          },
           "parcial": null,
           "local": {
             "estadio": "Raymond James Stadium",
@@ -5513,8 +5531,11 @@
           "mandante": "TEN",
           "kickoff": "2026-12-06T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 27
+          },
           "parcial": null,
           "local": {
             "estadio": "Nissan Stadium",
@@ -5539,8 +5560,11 @@
           "mandante": "ARI",
           "kickoff": "2026-12-06T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 38,
+            "mandante": 39
+          },
           "parcial": null,
           "local": {
             "estadio": "State Farm Stadium",
@@ -5565,8 +5589,11 @@
           "mandante": "DEN",
           "kickoff": "2026-12-06T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 10,
+            "mandante": 41
+          },
           "parcial": null,
           "local": {
             "estadio": "Empower Field at Mile High",
@@ -5591,8 +5618,11 @@
           "mandante": "MIN",
           "kickoff": "2026-12-06T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 30
+          },
           "parcial": null,
           "local": {
             "estadio": "U.S. Bank Stadium",
@@ -5617,8 +5647,11 @@
           "mandante": "NE",
           "kickoff": "2026-12-06T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 24,
+            "mandante": 26
+          },
           "parcial": null,
           "local": {
             "estadio": "Gillette Stadium",
@@ -5643,9 +5676,9 @@
           "mandante": "PIT",
           "kickoff": "2026-12-07T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "2:00 - 4th",
           "local": {
             "estadio": "Acrisure Stadium",
             "cidade": "Pittsburgh",
