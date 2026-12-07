@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-07T15:52:34.237Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873107",
+          "jogo": "HOU @ PIT",
+          "rotulo": "Semana 13",
+          "placar": "10 x 13"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-07T04:01:57.340Z",
       "origem": "sync-espn",
       "mudancas": [
