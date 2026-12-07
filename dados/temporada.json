@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-06T22:59:29.061Z",
-  "verificadoEm": "2026-12-06",
+  "atualizadoEm": "2026-12-07T04:01:57.337Z",
+  "verificadoEm": "2026-12-07",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -5560,9 +5560,12 @@
           "mandante": "ARI",
           "kickoff": "2026-12-06T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "8:50 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 38,
+            "mandante": 39
+          },
+          "parcial": null,
           "local": {
             "estadio": "State Farm Stadium",
             "cidade": "Glendale",
@@ -5586,9 +5589,12 @@
           "mandante": "DEN",
           "kickoff": "2026-12-06T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "11:50 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 10,
+            "mandante": 41
+          },
+          "parcial": null,
           "local": {
             "estadio": "Empower Field at Mile High",
             "cidade": "Denver",
@@ -5612,9 +5618,12 @@
           "mandante": "MIN",
           "kickoff": "2026-12-06T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 30
+          },
+          "parcial": null,
           "local": {
             "estadio": "U.S. Bank Stadium",
             "cidade": "Minneapolis",
@@ -5638,9 +5647,12 @@
           "mandante": "NE",
           "kickoff": "2026-12-06T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 24,
+            "mandante": 26
+          },
+          "parcial": null,
           "local": {
             "estadio": "Gillette Stadium",
             "cidade": "Foxborough",
@@ -5664,9 +5676,9 @@
           "mandante": "PIT",
           "kickoff": "2026-12-07T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "2:00 - 4th",
           "local": {
             "estadio": "Acrisure Stadium",
             "cidade": "Pittsburgh",
