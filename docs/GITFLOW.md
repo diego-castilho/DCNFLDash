@@ -49,6 +49,36 @@ git push origin main --tags
 Para trabalho que vale revisão antes de ir ao ar, o mesmo caminho via PR:
 `gh pr create --base main`. O validador roda no PR.
 
+## Assinatura e transporte — regra sem exceção
+
+**Todo commit é assinado. Todo push vai por SSH, com a chave no 1Password.**
+
+```
+remote            git@github.com:diego-castilho/DCNFLDash.git   (SSH, nunca HTTPS)
+commit.gpgsign    true
+tag.gpgsign       true
+gpg.format        ssh
+gpg.ssh.program   /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+```
+
+Não é preferência de estilo: a ruleset de `main` exige assinatura verificada, e foi
+justamente um commit do bot sem assinatura que travou a antiga `develop` por semanas.
+
+**Quando o 1Password está bloqueado**, o `git commit` falha com
+`1Password: failed to fill whole buffer` e o `git push` com
+`signing failed … communication with agent failed` — o agente chega a listar as chaves,
+mas não assina, porque há um pedido de aprovação esperando na tela do Mac.
+
+A resposta certa é **esperar o desbloqueio**. Não é:
+
+- trocar para HTTPS com o token do `gh` — autentica, mas contorna a cadeia que a regra
+  existe para garantir;
+- desligar `commit.gpgsign` para destravar — o push seria recusado pela ruleset de
+  qualquer forma, e com sorte: sem ela, entraria commit não assinado no histórico.
+
+O trabalho não se perde enquanto se espera: fica no diretório de trabalho, ou já em
+`staging`, e o commit é refeito igual depois.
+
 ## A exceção: commits de dados
 
 O sync automático commita **direto em `main`**, sem branch e sem PR.
