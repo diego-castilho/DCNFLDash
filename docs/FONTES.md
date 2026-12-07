@@ -157,8 +157,25 @@ Doze arquivos vieram por esse caminho: oito emissoras americanas, os logos do Su
 e do Monday Night, e os escudos da AFC e da NFC. O que não tem licença livre no Commons —
 NFL Network, NFL+ e o Thursday Night — continua como marca tipográfica desenhada no painel.
 
-Os escudos dos times e os logos dos canais brasileiros vieram do painel v1, extraídos do
-base64 embutido nele.
+Os logos dos canais brasileiros vieram do painel v1, extraídos do base64 embutido nele.
+
+**Os escudos dos 32 times vêm da CDN da ESPN** (`a.espncdn.com/i/teamlogos/nfl/500/<sigla>.png`),
+baixados por `scripts/baixar-escudos.mjs`. São PNG RGBA com a marca oficial de cada time e
+fundo transparente, convertidos para webp de 160px.
+
+A procedência aqui é diferente da dos logos de emissora, e a diferença é proposital: os do
+Commons têm licença livre verificável, estes são marcas registradas dos clubes, usadas para
+identificação num painel pessoal sem fins comerciais. Registrado assim para que ninguém
+confunda as duas situações depois.
+
+O motivo da troca: os escudos antigos, herdados do v1, eram VP8 **sem canal alfa** — cada
+logo trazia uma plaqueta opaca colada atrás, que num painel escuro aparecia como um
+retângulo branco ou azul-marinho em volta do escudo. Não havia CSS que resolvesse; o fundo
+estava dentro do arquivo. O script recusa qualquer PNG que venha sem alfa, justamente para
+o defeito não voltar sem ninguém notar.
+
+O script não roda no sync: escudo não muda de semana para semana. É manutenção, chamada à
+mão quando um time muda de identidade visual. Precisa de `cwebp` e do `sips` do macOS.
 
 **Por que arquivo e não base64:** o navegador cacheia o arquivo entre visitas, os JSONs
 continuam legíveis, o diff do git continua pequeno e trocar um logo é substituir um arquivo.

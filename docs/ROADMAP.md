@@ -129,6 +129,23 @@
   até uma faixa visível e, quando não tem matiz nenhum, quem vale é a cor de texto — que
   é justamente o acento da marca.
 - **Textos do bloco Playoffs encurtados** para caber em uma linha.
+- **Escudos sem recorte.** A moldura do confronto apertava o escudo em 54px dentro de um
+  anel de 78px; saiu, e o logo aparece inteiro no tamanho nativo do arquivo. No cabeçalho,
+  o `border-radius` comia os cantos do escudo — também saiu. E a marca dágua do fundo
+  ganhou máscara: some antes de chegar na borda, em vez de ser cortada num fio vertical.
+
+## Pronto — v0.8.3
+
+- **Escudos com transparência de verdade.** Os 32 herdados do painel v1 eram VP8 sem canal
+  alfa: cada um trazia uma plaqueta opaca colada atrás, que no fundo escuro virava um
+  retângulo em volta do logo. Agora vêm da CDN da ESPN em PNG RGBA, pela marca oficial de
+  cada time, por `scripts/baixar-escudos.mjs`.
+- **Nenhum escudo recortado.** Saíram a moldura do confronto no hero (que espremia o logo
+  de 72 para 54px) e o `border-radius` do cabeçalho. A marca dágua do fundo ganhou
+  máscara: desvanece antes da borda em vez de ser cortada num fio vertical.
+- **Visitante à esquerda, mandante à direita** no hero — a ordem com que a NFL escreve todo
+  confronto. Ela já diz quem joga em casa, então os selos "casa" e "fora" saíram. O cartão
+  da grade e o mapa já seguiam a mesma ordem, de cima para baixo.
 
 ## Pronto — v0.8.1
 
