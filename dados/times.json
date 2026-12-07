@@ -6,7 +6,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/ari.webp",
     "conferencia": "NFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png"
   },
   "ATL": {
     "sigla": "ATL",
@@ -15,7 +16,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/atl.webp",
     "conferencia": "NFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png"
   },
   "BAL": {
     "sigla": "BAL",
@@ -24,7 +26,8 @@
     "corTexto": "#9E7C0C",
     "escudo": "assets/escudos/bal.webp",
     "conferencia": "AFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
   },
   "BUF": {
     "sigla": "BUF",
@@ -33,7 +36,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/buf.webp",
     "conferencia": "AFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png"
   },
   "CAR": {
     "sigla": "CAR",
@@ -42,7 +46,8 @@
     "corTexto": "#111",
     "escudo": "assets/escudos/car.webp",
     "conferencia": "NFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png"
   },
   "CHI": {
     "sigla": "CHI",
@@ -51,7 +56,8 @@
     "corTexto": "#E64100",
     "escudo": "assets/escudos/chi.webp",
     "conferencia": "NFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
   },
   "CIN": {
     "sigla": "CIN",
@@ -60,7 +66,8 @@
     "corTexto": "#111",
     "escudo": "assets/escudos/cin.webp",
     "conferencia": "AFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
   },
   "CLE": {
     "sigla": "CLE",
@@ -69,7 +76,8 @@
     "corTexto": "#111",
     "escudo": "assets/escudos/cle.webp",
     "conferencia": "AFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
   },
   "DAL": {
     "sigla": "DAL",
@@ -78,7 +86,8 @@
     "corTexto": "#B0B7BC",
     "escudo": "assets/escudos/dal.webp",
     "conferencia": "NFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
   },
   "DEN": {
     "sigla": "DEN",
@@ -87,7 +96,8 @@
     "corTexto": "#FB4F14",
     "escudo": "assets/escudos/den.webp",
     "conferencia": "AFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
   },
   "DET": {
     "sigla": "DET",
@@ -96,7 +106,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/det.webp",
     "conferencia": "NFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
   },
   "GB": {
     "sigla": "GB",
@@ -105,7 +116,8 @@
     "corTexto": "#FFB612",
     "escudo": "assets/escudos/gb.webp",
     "conferencia": "NFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
   },
   "HOU": {
     "sigla": "HOU",
@@ -114,7 +126,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/hou.webp",
     "conferencia": "AFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
   },
   "IND": {
     "sigla": "IND",
@@ -123,7 +136,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/ind.webp",
     "conferencia": "AFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
   },
   "JAX": {
     "sigla": "JAX",
@@ -132,7 +146,8 @@
     "corTexto": "#D7A22A",
     "escudo": "assets/escudos/jax.webp",
     "conferencia": "AFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png"
   },
   "KC": {
     "sigla": "KC",
@@ -141,7 +156,8 @@
     "corTexto": "#FFB612",
     "escudo": "assets/escudos/kc.webp",
     "conferencia": "AFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
   },
   "LV": {
     "sigla": "LV",
@@ -150,7 +166,8 @@
     "corTexto": "#A5ACAF",
     "escudo": "assets/escudos/lv.webp",
     "conferencia": "AFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
   },
   "LAC": {
     "sigla": "LAC",
@@ -159,7 +176,8 @@
     "corTexto": "#FFC20E",
     "escudo": "assets/escudos/lac.webp",
     "conferencia": "AFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
   },
   "LAR": {
     "sigla": "LAR",
@@ -168,7 +186,8 @@
     "corTexto": "#FFD100",
     "escudo": "assets/escudos/lar.webp",
     "conferencia": "NFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png"
   },
   "MIA": {
     "sigla": "MIA",
@@ -177,7 +196,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/mia.webp",
     "conferencia": "AFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
   },
   "MIN": {
     "sigla": "MIN",
@@ -186,7 +206,8 @@
     "corTexto": "#FFC62F",
     "escudo": "assets/escudos/min.webp",
     "conferencia": "NFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
   },
   "NE": {
     "sigla": "NE",
@@ -195,7 +216,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/ne.webp",
     "conferencia": "AFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
   },
   "NO": {
     "sigla": "NO",
@@ -204,7 +226,8 @@
     "corTexto": "#111",
     "escudo": "assets/escudos/no.webp",
     "conferencia": "NFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png"
   },
   "NYG": {
     "sigla": "NYG",
@@ -213,7 +236,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/nyg.webp",
     "conferencia": "NFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
   },
   "NYJ": {
     "sigla": "NYJ",
@@ -222,7 +246,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/nyj.webp",
     "conferencia": "AFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
   },
   "PHI": {
     "sigla": "PHI",
@@ -231,7 +256,8 @@
     "corTexto": "#A5ACAF",
     "escudo": "assets/escudos/phi.webp",
     "conferencia": "NFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png"
   },
   "PIT": {
     "sigla": "PIT",
@@ -240,7 +266,8 @@
     "corTexto": "#FFB612",
     "escudo": "assets/escudos/pit.webp",
     "conferencia": "AFC",
-    "divisao": "Norte"
+    "divisao": "Norte",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png"
   },
   "SF": {
     "sigla": "SF",
@@ -249,7 +276,8 @@
     "corTexto": "#B3995D",
     "escudo": "assets/escudos/sf.webp",
     "conferencia": "NFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png"
   },
   "SEA": {
     "sigla": "SEA",
@@ -258,7 +286,8 @@
     "corTexto": "#69BE28",
     "escudo": "assets/escudos/sea.webp",
     "conferencia": "NFC",
-    "divisao": "Oeste"
+    "divisao": "Oeste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png"
   },
   "TB": {
     "sigla": "TB",
@@ -267,7 +296,8 @@
     "corTexto": "#fff",
     "escudo": "assets/escudos/tb.webp",
     "conferencia": "NFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png"
   },
   "TEN": {
     "sigla": "TEN",
@@ -276,7 +306,8 @@
     "corTexto": "#111",
     "escudo": "assets/escudos/ten.webp",
     "conferencia": "AFC",
-    "divisao": "Sul"
+    "divisao": "Sul",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png"
   },
   "WAS": {
     "sigla": "WAS",
@@ -285,6 +316,7 @@
     "corTexto": "#FFB612",
     "escudo": "assets/escudos/was.webp",
     "conferencia": "NFC",
-    "divisao": "Leste"
+    "divisao": "Leste",
+    "escudoOrigem": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png"
   }
 }

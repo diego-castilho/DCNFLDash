@@ -295,24 +295,26 @@ function situacao(j) {
 
   const casa = alvo.mandante === ME;
   const adv = casa ? alvo.visitante : alvo.mandante;
-  const pinta = (alvoEl, sigla, emCasa) => {
+  // Visitante à esquerda, mandante à direita — a ordem com que a NFL escreve todo
+  // confronto. Ela já diz quem joga em casa, então nenhum selo precisa dizer, e a
+  // linha "Local" no rodapé confirma. Vale aqui, no cartão da grade e no mapa.
+  const pinta = (alvoEl, sigla) => {
     const el = $(alvoEl);
     el.style.setProperty("--c", corDoTime(sigla));
     el.innerHTML = `<span class="esc">${escudo(sigla)}</span>
       <div class="txt">
         <div class="nm">${time(sigla).apelido}</div>
-        <div class="sg"><span class="sg-sig">${sigla}</span>${classificacaoDe(sigla)}
-          <span class="mando">${emCasa ? "casa" : "fora"}</span></div>
+        <div class="sg"><span class="sg-sig">${sigla}</span>${classificacaoDe(sigla)}</div>
       </div>`;
   };
-  pinta("#heroTimeA", ME, casa);
-  pinta("#heroTimeB", adv, !casa);
+  pinta("#heroTimeA", alvo.visitante);
+  pinta("#heroTimeB", alvo.mandante);
 
-  // As marcas d'água do fundo usam os mesmos escudos, só que gigantes e quase apagadas.
-  $("#heroMarcaA").src = time(ME).escudo;
-  $("#heroMarcaB").src = time(adv).escudo;
-  $("#hero").style.setProperty("--ca", corDoTime(ME));
-  $("#hero").style.setProperty("--cb", corDoTime(adv));
+  // As marcas d'água do fundo seguem a mesma ordem dos times no card.
+  $("#heroMarcaA").src = time(alvo.visitante).escudo;
+  $("#heroMarcaB").src = time(alvo.mandante).escudo;
+  $("#hero").style.setProperty("--ca", corDoTime(alvo.visitante));
+  $("#hero").style.setProperty("--cb", corDoTime(alvo.mandante));
 
   $("#heroRotulo").innerHTML = `${alvo.rotulo} · ${casa ? "em Pittsburgh" : "fora de casa"}`;
   $("#heroSelos").innerHTML = seloPacote(alvo.pacote, "grande") + seloLiga(ME) + seloLiga(adv);
