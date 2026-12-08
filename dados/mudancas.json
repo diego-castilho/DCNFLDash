@@ -1,6 +1,32 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-08T04:42:34.349Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "Vikings @ Patriots",
+          "rotulo": "Semana 14",
+          "canais": "sportv, getv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-08T04:42:33.173Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873108",
+          "jogo": "DAL @ SEA",
+          "rotulo": "Semana 13",
+          "placar": "10 x 36"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-07T15:52:34.237Z",
       "origem": "sync-espn",
       "mudancas": [

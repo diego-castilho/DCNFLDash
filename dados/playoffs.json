@@ -336,25 +336,10 @@
         "situacao": null
       },
       {
-        "sigla": "LAR",
-        "conferencia": "NFC",
-        "divisao": "Oeste",
-        "seed": 7,
-        "vitorias": 7,
-        "derrotas": 5,
-        "empates": 0,
-        "aproveitamento": 0.583,
-        "atras": 4,
-        "naConferencia": "5-2",
-        "naDivisao": "1-2",
-        "sequencia": -1,
-        "situacao": null
-      },
-      {
         "sigla": "GB",
         "conferencia": "NFC",
         "divisao": "Norte",
-        "seed": 8,
+        "seed": 7,
         "vitorias": 7,
         "derrotas": 5,
         "empates": 0,
@@ -369,14 +354,29 @@
         "sigla": "SEA",
         "conferencia": "NFC",
         "divisao": "Oeste",
-        "seed": 9,
-        "vitorias": 6,
+        "seed": 8,
+        "vitorias": 7,
         "derrotas": 5,
         "empates": 0,
-        "aproveitamento": 0.545,
-        "atras": 4.5,
-        "naConferencia": "2-4",
+        "aproveitamento": 0.583,
+        "atras": 4,
+        "naConferencia": "3-4",
         "naDivisao": "2-2",
+        "sequencia": 1,
+        "situacao": null
+      },
+      {
+        "sigla": "LAR",
+        "conferencia": "NFC",
+        "divisao": "Oeste",
+        "seed": 9,
+        "vitorias": 7,
+        "derrotas": 5,
+        "empates": 0,
+        "aproveitamento": 0.583,
+        "atras": 4,
+        "naConferencia": "5-2",
+        "naDivisao": "1-2",
         "sequencia": -1,
         "situacao": null
       },
@@ -401,13 +401,13 @@
         "divisao": "Leste",
         "seed": 11,
         "vitorias": 5,
-        "derrotas": 7,
+        "derrotas": 8,
         "empates": 0,
-        "aproveitamento": 0.417,
-        "atras": 6,
-        "naConferencia": "2-6",
+        "aproveitamento": 0.385,
+        "atras": 6.5,
+        "naConferencia": "2-7",
         "naDivisao": "2-2",
-        "sequencia": -1,
+        "sequencia": -2,
         "situacao": null
       },
       {
@@ -453,7 +453,7 @@
         "naConferencia": "3-7",
         "naDivisao": "1-4",
         "sequencia": 1,
-        "situacao": null
+        "situacao": "e"
       },
       {
         "sigla": "ATL",
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-07T15:52:35.737Z",
-  "verificadoEm": "2026-12-07"
+  "atualizadoEm": "2026-12-08T04:42:34.534Z",
+  "verificadoEm": "2026-12-08"
 }
