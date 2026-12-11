@@ -94,25 +94,10 @@
         "situacao": null
       },
       {
-        "sigla": "NE",
-        "conferencia": "AFC",
-        "divisao": "Leste",
-        "seed": 7,
-        "vitorias": 7,
-        "derrotas": 5,
-        "empates": 0,
-        "aproveitamento": 0.583,
-        "atras": 3,
-        "naConferencia": "7-1",
-        "naDivisao": "4-0",
-        "sequencia": 2,
-        "situacao": null
-      },
-      {
         "sigla": "CLE",
         "conferencia": "AFC",
         "divisao": "Norte",
-        "seed": 8,
+        "seed": 7,
         "vitorias": 7,
         "derrotas": 5,
         "empates": 0,
@@ -121,6 +106,21 @@
         "naConferencia": "5-4",
         "naDivisao": "3-1",
         "sequencia": 1,
+        "situacao": null
+      },
+      {
+        "sigla": "NE",
+        "conferencia": "AFC",
+        "divisao": "Leste",
+        "seed": 8,
+        "vitorias": 7,
+        "derrotas": 6,
+        "empates": 0,
+        "aproveitamento": 0.538,
+        "atras": 3.5,
+        "naConferencia": "7-1",
+        "naDivisao": "4-0",
+        "sequencia": -1,
         "situacao": null
       },
       {
@@ -306,22 +306,22 @@
         "situacao": null
       },
       {
-        "sigla": "DET",
+        "sigla": "MIN",
         "conferencia": "NFC",
         "divisao": "Norte",
         "seed": 5,
-        "vitorias": 9,
+        "vitorias": 10,
         "derrotas": 3,
         "empates": 0,
-        "aproveitamento": 0.75,
-        "atras": 2,
-        "naConferencia": "6-2",
-        "naDivisao": "2-1",
-        "sequencia": 1,
+        "aproveitamento": 0.769,
+        "atras": 1.5,
+        "naConferencia": "7-2",
+        "naDivisao": "3-1",
+        "sequencia": 3,
         "situacao": null
       },
       {
-        "sigla": "MIN",
+        "sigla": "DET",
         "conferencia": "NFC",
         "divisao": "Norte",
         "seed": 6,
@@ -330,9 +330,9 @@
         "empates": 0,
         "aproveitamento": 0.75,
         "atras": 2,
-        "naConferencia": "7-2",
-        "naDivisao": "3-1",
-        "sequencia": 2,
+        "naConferencia": "6-2",
+        "naDivisao": "2-1",
+        "sequencia": 1,
         "situacao": null
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-08T04:42:34.534Z",
+  "atualizadoEm": "2026-12-11T10:58:33.214Z",
   "verificadoEm": "2026-12-11"
 }
