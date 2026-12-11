@@ -1,6 +1,37 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-11T04:00:44.099Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Texans @ Commanders",
+          "rotulo": "Semana 14",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Giants @ Seahawks",
+          "rotulo": "Semana 14",
+          "canais": "sportv, getv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Chiefs @ Bengals",
+          "rotulo": "Semana 14",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Bills @ Packers",
+          "rotulo": "Semana 14",
+          "canais": "sportv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-08T04:42:34.349Z",
       "origem": "sync-grade-br",
       "mudancas": [
