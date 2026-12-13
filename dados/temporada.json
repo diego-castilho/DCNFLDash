@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-11T10:58:32.186Z",
+  "atualizadoEm": "2026-12-13T23:56:33.304Z",
   "verificadoEm": "2026-12-13",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -5773,8 +5773,11 @@
           "mandante": "BAL",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 33,
+            "mandante": 32
+          },
           "parcial": null,
           "local": {
             "estadio": "M&T Bank Stadium",
@@ -5799,8 +5802,11 @@
           "mandante": "CAR",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 35,
+            "mandante": 52
+          },
           "parcial": null,
           "local": {
             "estadio": "Bank of America Stadium",
@@ -5825,8 +5831,11 @@
           "mandante": "CIN",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 30
+          },
           "parcial": null,
           "local": {
             "estadio": "Paycor Stadium",
@@ -5851,8 +5860,11 @@
           "mandante": "CLE",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 13,
+            "mandante": 27
+          },
           "parcial": null,
           "local": {
             "estadio": "Huntington Bank Field",
@@ -5877,8 +5889,11 @@
           "mandante": "DET",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 24,
+            "mandante": 31
+          },
           "parcial": null,
           "local": {
             "estadio": "Ford Field",
@@ -5903,8 +5918,11 @@
           "mandante": "MIA",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 29,
+            "mandante": 23
+          },
           "parcial": null,
           "local": {
             "estadio": "Hard Rock Stadium",
@@ -5929,8 +5947,11 @@
           "mandante": "NYJ",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 24,
+            "mandante": 22
+          },
           "parcial": null,
           "local": {
             "estadio": "MetLife Stadium",
@@ -5955,8 +5976,11 @@
           "mandante": "PHI",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 27,
+            "mandante": 0
+          },
           "parcial": null,
           "local": {
             "estadio": "Lincoln Financial Field",
@@ -5981,8 +6005,11 @@
           "mandante": "WAS",
           "kickoff": "2026-12-13T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 19,
+            "mandante": 22
+          },
           "parcial": null,
           "local": {
             "estadio": "Northwest Stadium",
@@ -6007,9 +6034,9 @@
           "mandante": "LV",
           "kickoff": "2026-12-13T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "3:32 - 4th",
           "local": {
             "estadio": "Allegiant Stadium",
             "cidade": "Las Vegas",
@@ -6033,9 +6060,9 @@
           "mandante": "SEA",
           "kickoff": "2026-12-13T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "12:56 - 4th",
           "local": {
             "estadio": "Lumen Field",
             "cidade": "Seattle",
@@ -6059,9 +6086,9 @@
           "mandante": "SF",
           "kickoff": "2026-12-13T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "7:23 - 4th",
           "local": {
             "estadio": "Levi's Stadium",
             "cidade": "Santa Clara",

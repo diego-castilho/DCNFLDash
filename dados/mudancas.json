@@ -1,6 +1,75 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-13T23:56:33.307Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873116",
+          "jogo": "TB @ BAL",
+          "rotulo": "Semana 14",
+          "placar": "33 x 32"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873115",
+          "jogo": "NO @ CAR",
+          "rotulo": "Semana 14",
+          "placar": "35 x 52"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873119",
+          "jogo": "KC @ CIN",
+          "rotulo": "Semana 14",
+          "placar": "20 x 30"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873110",
+          "jogo": "ATL @ CLE",
+          "rotulo": "Semana 14",
+          "placar": "13 x 27"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873117",
+          "jogo": "TEN @ DET",
+          "rotulo": "Semana 14",
+          "placar": "24 x 31"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873111",
+          "jogo": "CHI @ MIA",
+          "rotulo": "Semana 14",
+          "placar": "29 x 23"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873112",
+          "jogo": "DEN @ NYJ",
+          "rotulo": "Semana 14",
+          "placar": "24 x 22"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873114",
+          "jogo": "IND @ PHI",
+          "rotulo": "Semana 14",
+          "placar": "27 x 0"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873113",
+          "jogo": "HOU @ WAS",
+          "rotulo": "Semana 14",
+          "placar": "19 x 22"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-12T03:53:56.383Z",
       "origem": "sync-grade-br",
       "mudancas": [
