@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-14T11:48:31.986Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873122",
+          "jogo": "BUF @ GB",
+          "rotulo": "Semana 14",
+          "placar": "40 x 37"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-14T02:16:56.310Z",
       "origem": "sync-espn",
       "mudancas": [

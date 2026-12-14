@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-14T02:16:56.298Z",
-  "verificadoEm": "2026-12-13",
+  "atualizadoEm": "2026-12-14T11:48:31.983Z",
+  "verificadoEm": "2026-12-14",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -6121,9 +6121,12 @@
           "mandante": "GB",
           "kickoff": "2026-12-14T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "13:11 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 40,
+            "mandante": 37
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lambeau Field",
             "cidade": "Green Bay",
