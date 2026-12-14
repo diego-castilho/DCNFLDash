@@ -1,6 +1,33 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-14T02:16:56.310Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873118",
+          "jogo": "LAC @ LV",
+          "rotulo": "Semana 14",
+          "placar": "41 x 18"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873121",
+          "jogo": "NYG @ SEA",
+          "rotulo": "Semana 14",
+          "placar": "10 x 38"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873120",
+          "jogo": "LAR @ SF",
+          "rotulo": "Semana 14",
+          "placar": "12 x 27"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-13T23:56:33.307Z",
       "origem": "sync-espn",
       "mudancas": [

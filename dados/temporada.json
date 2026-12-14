@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-13T23:56:33.304Z",
+  "atualizadoEm": "2026-12-14T02:16:56.298Z",
   "verificadoEm": "2026-12-13",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6034,9 +6034,12 @@
           "mandante": "LV",
           "kickoff": "2026-12-13T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "3:32 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 41,
+            "mandante": 18
+          },
+          "parcial": null,
           "local": {
             "estadio": "Allegiant Stadium",
             "cidade": "Las Vegas",
@@ -6060,9 +6063,12 @@
           "mandante": "SEA",
           "kickoff": "2026-12-13T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "12:56 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 10,
+            "mandante": 38
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lumen Field",
             "cidade": "Seattle",
@@ -6086,9 +6092,12 @@
           "mandante": "SF",
           "kickoff": "2026-12-13T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "7:23 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 12,
+            "mandante": 27
+          },
+          "parcial": null,
           "local": {
             "estadio": "Levi's Stadium",
             "cidade": "Santa Clara",
@@ -6112,9 +6121,9 @@
           "mandante": "GB",
           "kickoff": "2026-12-14T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "13:11 - 2nd",
           "local": {
             "estadio": "Lambeau Field",
             "cidade": "Green Bay",
