@@ -1,6 +1,64 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-15T08:09:14.255Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "49ers @ Chargers",
+          "rotulo": "Semana 15",
+          "canais": "sportv, getv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-15T08:09:12.932Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873123",
+          "jogo": "PIT @ JAX",
+          "rotulo": "Semana 14",
+          "placar": "9 x 27"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873145",
+          "jogo": "CIN @ IND",
+          "rotulo": "Semana 16",
+          "de": "2026-12-27T05:00Z",
+          "para": "2026-12-26T21:30Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873147",
+          "jogo": "WAS @ MIN",
+          "rotulo": "Semana 16",
+          "de": "2026-12-27T05:00Z",
+          "para": "2026-12-27T01:00Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873146",
+          "jogo": "TB @ ATL",
+          "rotulo": "Semana 16",
+          "de": "2026-12-27T05:00Z",
+          "para": "2026-12-27T18:00Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873144",
+          "jogo": "CAR @ PIT",
+          "rotulo": "Semana 16",
+          "de": "2026-12-27T05:00Z",
+          "para": "2026-12-27T18:00Z"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-14T11:48:31.986Z",
       "origem": "sync-espn",
       "mudancas": [

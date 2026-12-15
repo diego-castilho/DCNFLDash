@@ -34,10 +34,25 @@
         "situacao": null
       },
       {
+        "sigla": "JAX",
+        "conferencia": "AFC",
+        "divisao": "Sul",
+        "seed": 3,
+        "vitorias": 9,
+        "derrotas": 4,
+        "empates": 0,
+        "aproveitamento": 0.692,
+        "atras": 2,
+        "naConferencia": "8-2",
+        "naDivisao": "3-1",
+        "sequencia": 1,
+        "situacao": null
+      },
+      {
         "sigla": "CIN",
         "conferencia": "AFC",
         "divisao": "Norte",
-        "seed": 3,
+        "seed": 4,
         "vitorias": 9,
         "derrotas": 4,
         "empates": 0,
@@ -46,21 +61,6 @@
         "naConferencia": "6-3",
         "naDivisao": "2-2",
         "sequencia": 1,
-        "situacao": null
-      },
-      {
-        "sigla": "JAX",
-        "conferencia": "AFC",
-        "divisao": "Sul",
-        "seed": 4,
-        "vitorias": 8,
-        "derrotas": 4,
-        "empates": 0,
-        "aproveitamento": 0.667,
-        "atras": 2.5,
-        "naConferencia": "7-2",
-        "naDivisao": "3-1",
-        "sequencia": -1,
         "situacao": null
       },
       {
@@ -79,22 +79,22 @@
         "situacao": null
       },
       {
-        "sigla": "PIT",
+        "sigla": "CLE",
         "conferencia": "AFC",
         "divisao": "Norte",
         "seed": 6,
         "vitorias": 8,
-        "derrotas": 4,
+        "derrotas": 5,
         "empates": 0,
-        "aproveitamento": 0.667,
-        "atras": 2.5,
-        "naConferencia": "5-3",
-        "naDivisao": "2-2",
+        "aproveitamento": 0.615,
+        "atras": 3,
+        "naConferencia": "5-4",
+        "naDivisao": "3-1",
         "sequencia": 2,
         "situacao": null
       },
       {
-        "sigla": "CLE",
+        "sigla": "PIT",
         "conferencia": "AFC",
         "divisao": "Norte",
         "seed": 7,
@@ -104,8 +104,8 @@
         "aproveitamento": 0.615,
         "atras": 3,
         "naConferencia": "5-4",
-        "naDivisao": "3-1",
-        "sequencia": 2,
+        "naDivisao": "2-2",
+        "sequencia": -1,
         "situacao": null
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-14T11:48:33.586Z",
-  "verificadoEm": "2026-12-14"
+  "atualizadoEm": "2026-12-15T08:09:14.395Z",
+  "verificadoEm": "2026-12-15"
 }
