@@ -1,6 +1,24 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-17T08:59:59.104Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Seahawks @ Eagles",
+          "rotulo": "Semana 15",
+          "canais": "sportv, getv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Bears @ Bills",
+          "rotulo": "Semana 15",
+          "canais": "sportv, getv"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-15T08:09:14.255Z",
       "origem": "sync-grade-br",
       "mudancas": [
