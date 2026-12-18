@@ -641,8 +641,8 @@
       "canais": [
         "sportv"
       ],
-      "fonte": "regra fixa · Sunday Night · pacote do SporTV",
-      "url": "",
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
       "checadoEm": "2026-12-18",
       "confianca": "confirmado"
     },
@@ -1519,6 +1519,45 @@
       "canais": [
         "sportv",
         "getv"
+      ],
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
+      "checadoEm": "2026-12-18",
+      "confianca": "confirmado"
+    },
+    "15:JAX@HOU": {
+      "fase": "regular",
+      "semana": 15,
+      "visitante": "JAX",
+      "mandante": "HOU",
+      "canais": [
+        "sportv"
+      ],
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
+      "checadoEm": "2026-12-18",
+      "confianca": "confirmado"
+    },
+    "15:CIN@CAR": {
+      "fase": "regular",
+      "semana": 15,
+      "visitante": "CIN",
+      "mandante": "CAR",
+      "canais": [
+        "espn"
+      ],
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
+      "checadoEm": "2026-12-18",
+      "confianca": "confirmado"
+    },
+    "15:DEN@LV": {
+      "fase": "regular",
+      "semana": 15,
+      "visitante": "DEN",
+      "mandante": "LV",
+      "canais": [
+        "espn"
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",

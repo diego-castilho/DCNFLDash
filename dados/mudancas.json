@@ -1,6 +1,50 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-18T09:13:34.776Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Jaguars @ Texans",
+          "rotulo": "Semana 15",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Bengals @ Panthers",
+          "rotulo": "Semana 15",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Broncos @ Raiders",
+          "rotulo": "Semana 15",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Lions @ Vikings",
+          "rotulo": "Semana 15",
+          "canais": "sportv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-18T09:13:33.066Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873124",
+          "jogo": "SF @ LAC",
+          "rotulo": "Semana 15",
+          "placar": "31 x 21"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-17T08:59:59.104Z",
       "origem": "sync-grade-br",
       "mudancas": [
