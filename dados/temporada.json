@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-15T08:09:12.930Z",
+  "atualizadoEm": "2026-12-18T02:59:43.258Z",
   "verificadoEm": "2026-12-17",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6188,9 +6188,9 @@
           "mandante": "LAC",
           "kickoff": "2026-12-18T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "15:00 - 3rd",
           "local": {
             "estadio": "SoFi Stadium",
             "cidade": "Inglewood",
