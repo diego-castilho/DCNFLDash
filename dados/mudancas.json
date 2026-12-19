@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-19T08:48:13.919Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "Patriots @ Chiefs",
+          "rotulo": "Semana 15",
+          "canais": "espn",
+          "de": "espn"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-18T09:13:34.776Z",
       "origem": "sync-grade-br",
       "mudancas": [
