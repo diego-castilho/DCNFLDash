@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-20T19:42:21.771Z",
+  "atualizadoEm": "2026-12-20T22:56:16.832Z",
   "verificadoEm": "2026-12-20",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6275,9 +6275,12 @@
           "mandante": "CAR",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "0:02 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 45
+          },
+          "parcial": null,
           "local": {
             "estadio": "Bank of America Stadium",
             "cidade": "Charlotte",
@@ -6301,9 +6304,12 @@
           "mandante": "GB",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "14:20 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 7,
+            "mandante": 28
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lambeau Field",
             "cidade": "Green Bay",
@@ -6327,9 +6333,12 @@
           "mandante": "HOU",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "0:11 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 16,
+            "mandante": 10
+          },
+          "parcial": null,
           "local": {
             "estadio": "Reliant Stadium",
             "cidade": "Houston",
@@ -6353,9 +6362,12 @@
           "mandante": "NYG",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 13,
+            "mandante": 21
+          },
+          "parcial": null,
           "local": {
             "estadio": "MetLife Stadium",
             "cidade": "East Rutherford",
@@ -6379,9 +6391,12 @@
           "mandante": "PIT",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 13,
+            "mandante": 13
+          },
+          "parcial": null,
           "local": {
             "estadio": "Acrisure Stadium",
             "cidade": "Pittsburgh",
@@ -6405,9 +6420,12 @@
           "mandante": "TB",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "14:16 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 32,
+            "mandante": 20
+          },
+          "parcial": null,
           "local": {
             "estadio": "Raymond James Stadium",
             "cidade": "Tampa",
@@ -6431,9 +6449,12 @@
           "mandante": "TEN",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 14,
+            "mandante": 20
+          },
+          "parcial": null,
           "local": {
             "estadio": "Nissan Stadium",
             "cidade": "Nashville",
@@ -6457,9 +6478,12 @@
           "mandante": "WAS",
           "kickoff": "2026-12-20T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "11:52 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 22,
+            "mandante": 21
+          },
+          "parcial": null,
           "local": {
             "estadio": "Northwest Stadium",
             "cidade": "Landover",
@@ -6483,9 +6507,9 @@
           "mandante": "ARI",
           "kickoff": "2026-12-20T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "12:45 - 3rd",
           "local": {
             "estadio": "State Farm Stadium",
             "cidade": "Glendale",
@@ -6509,9 +6533,9 @@
           "mandante": "LAR",
           "kickoff": "2026-12-20T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "15:00 - 3rd",
           "local": {
             "estadio": "SoFi Stadium",
             "cidade": "Inglewood",
@@ -6535,9 +6559,9 @@
           "mandante": "LV",
           "kickoff": "2026-12-20T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "Halftime",
           "local": {
             "estadio": "Allegiant Stadium",
             "cidade": "Las Vegas",

@@ -1,6 +1,68 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-20T22:56:16.835Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873129",
+          "jogo": "CIN @ CAR",
+          "rotulo": "Semana 15",
+          "placar": "20 x 45"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873133",
+          "jogo": "MIA @ GB",
+          "rotulo": "Semana 15",
+          "placar": "7 x 28"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873132",
+          "jogo": "JAX @ HOU",
+          "rotulo": "Semana 15",
+          "placar": "16 x 10"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873130",
+          "jogo": "CLE @ NYG",
+          "rotulo": "Semana 15",
+          "placar": "13 x 21"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873128",
+          "jogo": "BAL @ PIT",
+          "rotulo": "Semana 15",
+          "placar": "13 x 13"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873134",
+          "jogo": "NO @ TB",
+          "rotulo": "Semana 15",
+          "placar": "32 x 20"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873131",
+          "jogo": "IND @ TEN",
+          "rotulo": "Semana 15",
+          "placar": "14 x 20"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873127",
+          "jogo": "ATL @ WAS",
+          "rotulo": "Semana 15",
+          "placar": "22 x 21"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-20T05:25:08.279Z",
       "origem": "sync-espn",
       "mudancas": [
