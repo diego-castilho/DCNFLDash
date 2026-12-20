@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-18T09:13:33.064Z",
+  "atualizadoEm": "2026-12-20T00:14:41.905Z",
   "verificadoEm": "2026-12-19",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6217,9 +6217,9 @@
           "mandante": "PHI",
           "kickoff": "2026-12-19T22:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "13:39 - 4th",
           "local": {
             "estadio": "Lincoln Financial Field",
             "cidade": "Philadelphia",
