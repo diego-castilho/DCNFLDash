@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-20T00:14:41.905Z",
-  "verificadoEm": "2026-12-19",
+  "atualizadoEm": "2026-12-20T05:25:08.277Z",
+  "verificadoEm": "2026-12-20",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -6217,9 +6217,12 @@
           "mandante": "PHI",
           "kickoff": "2026-12-19T22:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "13:39 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 25,
+            "mandante": 17
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lincoln Financial Field",
             "cidade": "Philadelphia",
@@ -6243,8 +6246,11 @@
           "mandante": "BUF",
           "kickoff": "2026-12-20T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 28,
+            "mandante": 34
+          },
           "parcial": null,
           "local": {
             "estadio": "Highmark Stadium",

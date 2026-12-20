@@ -1,6 +1,26 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-20T05:25:08.279Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873125",
+          "jogo": "SEA @ PHI",
+          "rotulo": "Semana 15",
+          "placar": "25 x 17"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873126",
+          "jogo": "CHI @ BUF",
+          "rotulo": "Semana 15",
+          "placar": "28 x 34"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-19T08:48:13.919Z",
       "origem": "sync-grade-br",
       "mudancas": [
