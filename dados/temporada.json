@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-20T22:56:16.832Z",
+  "atualizadoEm": "2026-12-21T01:42:35.149Z",
   "verificadoEm": "2026-12-20",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6507,9 +6507,12 @@
           "mandante": "ARI",
           "kickoff": "2026-12-20T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "12:45 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 35,
+            "mandante": 14
+          },
+          "parcial": null,
           "local": {
             "estadio": "State Farm Stadium",
             "cidade": "Glendale",
@@ -6533,9 +6536,12 @@
           "mandante": "LAR",
           "kickoff": "2026-12-20T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "15:00 - 3rd",
+          "estado": "final",
+          "placar": {
+            "visitante": 23,
+            "mandante": 30
+          },
+          "parcial": null,
           "local": {
             "estadio": "SoFi Stadium",
             "cidade": "Inglewood",
@@ -6559,9 +6565,12 @@
           "mandante": "LV",
           "kickoff": "2026-12-20T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 31,
+            "mandante": 30
+          },
+          "parcial": null,
           "local": {
             "estadio": "Allegiant Stadium",
             "cidade": "Las Vegas",
@@ -6585,9 +6594,9 @@
           "mandante": "MIN",
           "kickoff": "2026-12-21T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "3:27 - 1st",
           "local": {
             "estadio": "U.S. Bank Stadium",
             "cidade": "Minneapolis",

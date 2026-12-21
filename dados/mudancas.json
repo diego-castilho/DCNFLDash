@@ -1,6 +1,33 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-21T01:42:35.152Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873135",
+          "jogo": "NYJ @ ARI",
+          "rotulo": "Semana 15",
+          "placar": "35 x 14"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873136",
+          "jogo": "DAL @ LAR",
+          "rotulo": "Semana 15",
+          "placar": "23 x 30"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873137",
+          "jogo": "DEN @ LV",
+          "rotulo": "Semana 15",
+          "placar": "31 x 30"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-20T22:56:16.835Z",
       "origem": "sync-espn",
       "mudancas": [
