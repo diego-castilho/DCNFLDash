@@ -310,14 +310,14 @@
         "conferencia": "NFC",
         "divisao": "Norte",
         "seed": 5,
-        "vitorias": 10,
+        "vitorias": 11,
         "derrotas": 3,
         "empates": 0,
-        "aproveitamento": 0.769,
-        "atras": 2.5,
-        "naConferencia": "6-2",
-        "naDivisao": "2-1",
-        "sequencia": 2,
+        "aproveitamento": 0.786,
+        "atras": 2,
+        "naConferencia": "7-2",
+        "naDivisao": "3-1",
+        "sequencia": 3,
         "situacao": null
       },
       {
@@ -326,13 +326,13 @@
         "divisao": "Norte",
         "seed": 6,
         "vitorias": 10,
-        "derrotas": 3,
+        "derrotas": 4,
         "empates": 0,
-        "aproveitamento": 0.769,
-        "atras": 2.5,
-        "naConferencia": "7-2",
-        "naDivisao": "3-1",
-        "sequencia": 3,
+        "aproveitamento": 0.714,
+        "atras": 3,
+        "naConferencia": "7-3",
+        "naDivisao": "3-2",
+        "sequencia": -1,
         "situacao": null
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-21T01:42:36.931Z",
-  "verificadoEm": "2026-12-20"
+  "atualizadoEm": "2026-12-21T08:00:31.787Z",
+  "verificadoEm": "2026-12-21"
 }

@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-21T01:42:35.149Z",
-  "verificadoEm": "2026-12-20",
+  "atualizadoEm": "2026-12-21T08:00:29.613Z",
+  "verificadoEm": "2026-12-21",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -6594,9 +6594,12 @@
           "mandante": "MIN",
           "kickoff": "2026-12-21T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "3:27 - 1st",
+          "estado": "final",
+          "placar": {
+            "visitante": 27,
+            "mandante": 24
+          },
+          "parcial": null,
           "local": {
             "estadio": "U.S. Bank Stadium",
             "cidade": "Minneapolis",
