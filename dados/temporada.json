@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-22T07:08:44.239Z",
+  "atualizadoEm": "2026-12-22T17:48:17.799Z",
   "verificadoEm": "2026-12-22",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -7112,8 +7112,8 @@
           "aDefinir": false,
           "visitante": "WAS",
           "mandante": "JAX",
-          "kickoff": "2027-01-03T05:00Z",
-          "horarioAConfirmar": true,
+          "kickoff": "2027-01-02T21:30Z",
+          "horarioAConfirmar": false,
           "estado": "agendado",
           "placar": null,
           "parcial": null,
@@ -7123,10 +7123,12 @@
             "uf": "FL",
             "pais": "USA"
           },
-          "emissoraEua": "",
-          "emissoras": [],
+          "emissoraEua": "NBC",
+          "emissoras": [
+            "nbc"
+          ],
           "pacote": null,
-          "nota": "Flex Game: 1/2 or 1/3"
+          "nota": ""
         },
         {
           "id": "401873158",
@@ -7136,8 +7138,8 @@
           "aDefinir": false,
           "visitante": "KC",
           "mandante": "LAC",
-          "kickoff": "2027-01-03T05:00Z",
-          "horarioAConfirmar": true,
+          "kickoff": "2027-01-03T01:00Z",
+          "horarioAConfirmar": false,
           "estado": "agendado",
           "placar": null,
           "parcial": null,
@@ -7147,58 +7149,12 @@
             "uf": "CA",
             "pais": "USA"
           },
-          "emissoraEua": "",
-          "emissoras": [],
+          "emissoraEua": "Peacock",
+          "emissoras": [
+            "peacock"
+          ],
           "pacote": null,
-          "nota": "Flex Game: 1/2 or 1/3"
-        },
-        {
-          "id": "401873157",
-          "fase": "regular",
-          "semana": 17,
-          "rotulo": "Semana 17",
-          "aDefinir": false,
-          "visitante": "DEN",
-          "mandante": "NE",
-          "kickoff": "2027-01-03T05:00Z",
-          "horarioAConfirmar": true,
-          "estado": "agendado",
-          "placar": null,
-          "parcial": null,
-          "local": {
-            "estadio": "Gillette Stadium",
-            "cidade": "Foxborough",
-            "uf": "MA",
-            "pais": "USA"
-          },
-          "emissoraEua": "",
-          "emissoras": [],
-          "pacote": null,
-          "nota": "Flex Game: 1/2 or 1/3"
-        },
-        {
-          "id": "401873159",
-          "fase": "regular",
-          "semana": 17,
-          "rotulo": "Semana 17",
-          "aDefinir": false,
-          "visitante": "LAR",
-          "mandante": "TB",
-          "kickoff": "2027-01-03T05:00Z",
-          "horarioAConfirmar": true,
-          "estado": "agendado",
-          "placar": null,
-          "parcial": null,
-          "local": {
-            "estadio": "Raymond James Stadium",
-            "cidade": "Tampa",
-            "uf": "FL",
-            "pais": "USA"
-          },
-          "emissoraEua": "",
-          "emissoras": [],
-          "pacote": null,
-          "nota": "Flex Game: 1/2 or 1/3"
+          "nota": ""
         },
         {
           "id": "401873164",
@@ -7245,9 +7201,9 @@
             "uf": "NC",
             "pais": "USA"
           },
-          "emissoraEua": "Fox",
+          "emissoraEua": "CBS",
           "emissoras": [
-            "fox"
+            "cbs"
           ],
           "pacote": null,
           "nota": ""
@@ -7357,6 +7313,32 @@
           "nota": ""
         },
         {
+          "id": "401873159",
+          "fase": "regular",
+          "semana": 17,
+          "rotulo": "Semana 17",
+          "aDefinir": false,
+          "visitante": "LAR",
+          "mandante": "TB",
+          "kickoff": "2027-01-03T18:00Z",
+          "horarioAConfirmar": false,
+          "estado": "agendado",
+          "placar": null,
+          "parcial": null,
+          "local": {
+            "estadio": "Raymond James Stadium",
+            "cidade": "Tampa",
+            "uf": "FL",
+            "pais": "USA"
+          },
+          "emissoraEua": "Fox",
+          "emissoras": [
+            "fox"
+          ],
+          "pacote": null,
+          "nota": ""
+        },
+        {
           "id": "401873166",
           "fase": "regular",
           "semana": 17,
@@ -7442,7 +7424,7 @@
           "aDefinir": false,
           "visitante": "PHI",
           "mandante": "SF",
-          "kickoff": "2027-01-04T01:20Z",
+          "kickoff": "2027-01-03T21:25Z",
           "horarioAConfirmar": false,
           "estado": "agendado",
           "placar": null,
@@ -7451,6 +7433,32 @@
             "estadio": "Levi's Stadium",
             "cidade": "Santa Clara",
             "uf": "CA",
+            "pais": "USA"
+          },
+          "emissoraEua": "Fox",
+          "emissoras": [
+            "fox"
+          ],
+          "pacote": null,
+          "nota": ""
+        },
+        {
+          "id": "401873157",
+          "fase": "regular",
+          "semana": 17,
+          "rotulo": "Semana 17",
+          "aDefinir": false,
+          "visitante": "DEN",
+          "mandante": "NE",
+          "kickoff": "2027-01-04T01:20Z",
+          "horarioAConfirmar": false,
+          "estado": "agendado",
+          "placar": null,
+          "parcial": null,
+          "local": {
+            "estadio": "Gillette Stadium",
+            "cidade": "Foxborough",
+            "uf": "MA",
             "pais": "USA"
           },
           "emissoraEua": "NBC",

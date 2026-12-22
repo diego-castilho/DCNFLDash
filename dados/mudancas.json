@@ -1,6 +1,52 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-22T17:48:17.802Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "horário alterado",
+          "id": "401873160",
+          "jogo": "WAS @ JAX",
+          "rotulo": "Semana 17",
+          "de": "2027-01-03T05:00Z",
+          "para": "2027-01-02T21:30Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873158",
+          "jogo": "KC @ LAC",
+          "rotulo": "Semana 17",
+          "de": "2027-01-03T05:00Z",
+          "para": "2027-01-03T01:00Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873159",
+          "jogo": "LAR @ TB",
+          "rotulo": "Semana 17",
+          "de": "2027-01-03T05:00Z",
+          "para": "2027-01-03T18:00Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873170",
+          "jogo": "PHI @ SF",
+          "rotulo": "Semana 17",
+          "de": "2027-01-04T01:20Z",
+          "para": "2027-01-03T21:25Z"
+        },
+        {
+          "tipo": "horário alterado",
+          "id": "401873157",
+          "jogo": "DEN @ NE",
+          "rotulo": "Semana 17",
+          "de": "2027-01-03T05:00Z",
+          "para": "2027-01-04T01:20Z"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-22T07:08:46.853Z",
       "origem": "sync-grade-br",
       "mudancas": [

@@ -1564,6 +1564,19 @@
       "url": "https://ge.globo.com/agenda/",
       "checadoEm": "2026-12-22",
       "confianca": "confirmado"
+    },
+    "17:DEN@NE": {
+      "fase": "regular",
+      "semana": 17,
+      "visitante": "DEN",
+      "mandante": "NE",
+      "canais": [
+        "sportv"
+      ],
+      "fonte": "regra fixa · Sunday Night · pacote do SporTV",
+      "url": "",
+      "checadoEm": "2026-12-22",
+      "confianca": "confirmado"
     }
   }
 }
