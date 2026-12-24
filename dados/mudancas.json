@@ -1,6 +1,24 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-24T06:53:12.787Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Bengals @ Colts",
+          "rotulo": "Semana 16",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Commanders @ Vikings",
+          "rotulo": "Semana 16",
+          "canais": "sportv"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-22T17:48:17.802Z",
       "origem": "sync-espn",
       "mudancas": [

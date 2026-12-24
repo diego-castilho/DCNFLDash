@@ -1577,6 +1577,32 @@
       "url": "",
       "checadoEm": "2026-12-24",
       "confianca": "confirmado"
+    },
+    "16:CIN@IND": {
+      "fase": "regular",
+      "semana": 16,
+      "visitante": "CIN",
+      "mandante": "IND",
+      "canais": [
+        "sportv"
+      ],
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
+      "checadoEm": "2026-12-24",
+      "confianca": "confirmado"
+    },
+    "16:WAS@MIN": {
+      "fase": "regular",
+      "semana": 16,
+      "visitante": "WAS",
+      "mandante": "MIN",
+      "canais": [
+        "sportv"
+      ],
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
+      "checadoEm": "2026-12-24",
+      "confianca": "confirmado"
     }
   }
 }
