@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-22T17:48:17.799Z",
-  "verificadoEm": "2026-12-24",
+  "atualizadoEm": "2026-12-25T06:38:34.745Z",
+  "verificadoEm": "2026-12-25",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -6662,8 +6662,11 @@
           "mandante": "PHI",
           "kickoff": "2026-12-25T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 13
+          },
           "parcial": null,
           "local": {
             "estadio": "Lincoln Financial Field",

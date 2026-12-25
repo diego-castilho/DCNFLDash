@@ -1,6 +1,44 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-25T06:38:37.308Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Panthers @ Steelers",
+          "rotulo": "Semana 16",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "49ers @ Chiefs",
+          "rotulo": "Semana 16",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Jaguars @ Cowboys",
+          "rotulo": "Semana 16",
+          "canais": "sportv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-25T06:38:34.747Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873140",
+          "jogo": "HOU @ PHI",
+          "rotulo": "Semana 16",
+          "placar": "17 x 13"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-24T06:53:12.787Z",
       "origem": "sync-grade-br",
       "mudancas": [
