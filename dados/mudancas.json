@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-25T23:39:56.020Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873141",
+          "jogo": "GB @ CHI",
+          "rotulo": "Semana 16",
+          "placar": "19 x 21"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-25T06:38:37.308Z",
       "origem": "sync-grade-br",
       "mudancas": [
