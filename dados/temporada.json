@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-25T06:38:34.745Z",
+  "atualizadoEm": "2026-12-25T19:57:59.175Z",
   "verificadoEm": "2026-12-25",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6691,9 +6691,9 @@
           "mandante": "CHI",
           "kickoff": "2026-12-25T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "6:55 - 3rd",
           "local": {
             "estadio": "Soldier Field",
             "cidade": "Chicago",
