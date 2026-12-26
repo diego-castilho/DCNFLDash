@@ -1,6 +1,32 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-26T03:41:01.103Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "Giants @ Lions",
+          "rotulo": "Semana 16",
+          "canais": "espn",
+          "de": "espn"
+        }
+      ]
+    },
+    {
+      "quando": "2026-12-26T03:40:59.529Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873142",
+          "jogo": "BUF @ DEN",
+          "rotulo": "Semana 16",
+          "placar": "24 x 20"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-25T23:39:56.020Z",
       "origem": "sync-espn",
       "mudancas": [
