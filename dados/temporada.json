@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-26T03:40:59.521Z",
+  "atualizadoEm": "2026-12-26T10:41:59.396Z",
   "verificadoEm": "2026-12-26",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6749,9 +6749,12 @@
           "mandante": "SEA",
           "kickoff": "2026-12-26T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "11:01 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 13,
+            "mandante": 20
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lumen Field",
             "cidade": "Seattle",

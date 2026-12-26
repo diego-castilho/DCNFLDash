@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-26T10:41:59.398Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873143",
+          "jogo": "LAR @ SEA",
+          "rotulo": "Semana 16",
+          "placar": "13 x 20"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-26T03:41:01.103Z",
       "origem": "sync-grade-br",
       "mudancas": [
