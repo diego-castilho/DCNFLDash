@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-26T10:41:59.396Z",
+  "atualizadoEm": "2026-12-27T00:12:55.468Z",
   "verificadoEm": "2026-12-26",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6778,9 +6778,9 @@
           "mandante": "IND",
           "kickoff": "2026-12-26T21:30Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "10:18 - 4th",
           "local": {
             "estadio": "Lucas Oil Stadium",
             "cidade": "Indianapolis",
