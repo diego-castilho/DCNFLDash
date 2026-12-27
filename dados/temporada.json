@@ -1,6 +1,6 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-27T18:37:49.605Z",
+  "atualizadoEm": "2026-12-27T22:41:56.270Z",
   "verificadoEm": "2026-12-27",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
@@ -6836,9 +6836,12 @@
           "mandante": "ATL",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "11:18 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 26,
+            "mandante": 9
+          },
+          "parcial": null,
           "local": {
             "estadio": "Mercedes-Benz Stadium",
             "cidade": "Atlanta",
@@ -6862,9 +6865,12 @@
           "mandante": "BAL",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "0:46 - 1st",
+          "estado": "final",
+          "placar": {
+            "visitante": 20,
+            "mandante": 23
+          },
+          "parcial": null,
           "local": {
             "estadio": "M&T Bank Stadium",
             "cidade": "Baltimore",
@@ -6888,9 +6894,12 @@
           "mandante": "MIA",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "15:00 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 22,
+            "mandante": 20
+          },
+          "parcial": null,
           "local": {
             "estadio": "Hard Rock Stadium",
             "cidade": "Miami Gardens",
@@ -6914,9 +6923,12 @@
           "mandante": "NO",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "4:25 - 1st",
+          "estado": "final",
+          "placar": {
+            "visitante": 16,
+            "mandante": 41
+          },
+          "parcial": null,
           "local": {
             "estadio": "Caesars Superdome",
             "cidade": "New Orleans",
@@ -6940,9 +6952,12 @@
           "mandante": "NYJ",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "14:59 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 0,
+            "mandante": 34
+          },
+          "parcial": null,
           "local": {
             "estadio": "MetLife Stadium",
             "cidade": "East Rutherford",
@@ -6966,9 +6981,12 @@
           "mandante": "PIT",
           "kickoff": "2026-12-27T18:00Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "1:55 - 1st",
+          "estado": "final",
+          "placar": {
+            "visitante": 16,
+            "mandante": 6
+          },
+          "parcial": null,
           "local": {
             "estadio": "Acrisure Stadium",
             "cidade": "Pittsburgh",
@@ -6992,9 +7010,9 @@
           "mandante": "LV",
           "kickoff": "2026-12-27T21:05Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "13:31 - 3rd",
           "local": {
             "estadio": "Allegiant Stadium",
             "cidade": "Las Vegas",
@@ -7018,9 +7036,9 @@
           "mandante": "KC",
           "kickoff": "2026-12-27T21:25Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "Halftime",
           "local": {
             "estadio": "Arrowhead Stadium",
             "cidade": "Kansas City",

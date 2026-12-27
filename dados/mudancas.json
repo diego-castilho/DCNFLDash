@@ -1,6 +1,54 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-27T22:41:56.272Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873146",
+          "jogo": "TB @ ATL",
+          "rotulo": "Semana 16",
+          "placar": "26 x 9"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873149",
+          "jogo": "CLE @ BAL",
+          "rotulo": "Semana 16",
+          "placar": "20 x 23"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873150",
+          "jogo": "LAC @ MIA",
+          "rotulo": "Semana 16",
+          "placar": "22 x 20"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873148",
+          "jogo": "ARI @ NO",
+          "rotulo": "Semana 16",
+          "placar": "16 x 41"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873151",
+          "jogo": "NE @ NYJ",
+          "rotulo": "Semana 16",
+          "placar": "0 x 34"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873144",
+          "jogo": "CAR @ PIT",
+          "rotulo": "Semana 16",
+          "placar": "16 x 6"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-27T06:09:15.647Z",
       "origem": "sync-espn",
       "mudancas": [
