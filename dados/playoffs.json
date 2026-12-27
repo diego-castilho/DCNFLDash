@@ -53,14 +53,14 @@
         "conferencia": "AFC",
         "divisao": "Norte",
         "seed": 4,
-        "vitorias": 9,
+        "vitorias": 10,
         "derrotas": 5,
         "empates": 0,
-        "aproveitamento": 0.643,
-        "atras": 3.5,
-        "naConferencia": "6-3",
+        "aproveitamento": 0.667,
+        "atras": 3,
+        "naConferencia": "7-3",
         "naDivisao": "2-2",
-        "sequencia": -1,
+        "sequencia": 1,
         "situacao": null
       },
       {
@@ -189,13 +189,13 @@
         "divisao": "Sul",
         "seed": 13,
         "vitorias": 4,
-        "derrotas": 10,
+        "derrotas": 11,
         "empates": 0,
-        "aproveitamento": 0.286,
-        "atras": 8.5,
-        "naConferencia": "2-7",
+        "aproveitamento": 0.267,
+        "atras": 9,
+        "naConferencia": "2-8",
         "naDivisao": "1-4",
-        "sequencia": -1,
+        "sequencia": -2,
         "situacao": "e"
       },
       {
@@ -326,13 +326,13 @@
         "divisao": "Norte",
         "seed": 6,
         "vitorias": 10,
-        "derrotas": 4,
+        "derrotas": 5,
         "empates": 0,
-        "aproveitamento": 0.714,
-        "atras": 3,
-        "naConferencia": "7-3",
+        "aproveitamento": 0.667,
+        "atras": 3.5,
+        "naConferencia": "7-4",
         "naDivisao": "3-2",
-        "sequencia": -1,
+        "sequencia": -2,
         "situacao": null
       },
       {
@@ -385,14 +385,14 @@
         "conferencia": "NFC",
         "divisao": "Leste",
         "seed": 10,
-        "vitorias": 6,
+        "vitorias": 7,
         "derrotas": 7,
         "empates": 1,
-        "aproveitamento": 0.464,
-        "atras": 6.5,
-        "naConferencia": "4-5-1",
+        "aproveitamento": 0.5,
+        "atras": 6,
+        "naConferencia": "5-5-1",
         "naDivisao": "2-2-1",
-        "sequencia": -1,
+        "sequencia": 1,
         "situacao": null
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-26T10:42:01.663Z",
-  "verificadoEm": "2026-12-26"
+  "atualizadoEm": "2026-12-27T06:09:17.664Z",
+  "verificadoEm": "2026-12-27"
 }

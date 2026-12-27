@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-27T00:12:55.468Z",
-  "verificadoEm": "2026-12-26",
+  "atualizadoEm": "2026-12-27T06:09:15.642Z",
+  "verificadoEm": "2026-12-27",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -6778,9 +6778,12 @@
           "mandante": "IND",
           "kickoff": "2026-12-26T21:30Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "10:18 - 4th",
+          "estado": "final",
+          "placar": {
+            "visitante": 41,
+            "mandante": 23
+          },
+          "parcial": null,
           "local": {
             "estadio": "Lucas Oil Stadium",
             "cidade": "Indianapolis",
@@ -6804,8 +6807,11 @@
           "mandante": "MIN",
           "kickoff": "2026-12-27T01:00Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
-          "placar": null,
+          "estado": "final",
+          "placar": {
+            "visitante": 17,
+            "mandante": 10
+          },
           "parcial": null,
           "local": {
             "estadio": "U.S. Bank Stadium",

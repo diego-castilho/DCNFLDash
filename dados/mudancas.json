@@ -1,6 +1,26 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-27T06:09:15.647Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873145",
+          "jogo": "CIN @ IND",
+          "rotulo": "Semana 16",
+          "placar": "41 x 23"
+        },
+        {
+          "tipo": "placar final",
+          "id": "401873147",
+          "jogo": "WAS @ MIN",
+          "rotulo": "Semana 16",
+          "placar": "17 x 10"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-26T10:41:59.398Z",
       "origem": "sync-espn",
       "mudancas": [
