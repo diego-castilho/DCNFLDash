@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-28T02:29:25.561Z",
-  "verificadoEm": "2026-12-27",
+  "atualizadoEm": "2026-12-28T10:08:54.886Z",
+  "verificadoEm": "2026-12-28",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -7068,9 +7068,12 @@
           "mandante": "DAL",
           "kickoff": "2026-12-28T01:20Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "6:50 - 2nd",
+          "estado": "final",
+          "placar": {
+            "visitante": 30,
+            "mandante": 24
+          },
+          "parcial": null,
           "local": {
             "estadio": "AT&T Stadium",
             "cidade": "Arlington",

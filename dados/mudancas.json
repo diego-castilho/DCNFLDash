@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-28T10:08:54.888Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873154",
+          "jogo": "JAX @ DAL",
+          "rotulo": "Semana 16",
+          "placar": "30 x 24"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-28T02:29:25.563Z",
       "origem": "sync-espn",
       "mudancas": [

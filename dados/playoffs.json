@@ -38,14 +38,14 @@
         "conferencia": "AFC",
         "divisao": "Sul",
         "seed": 3,
-        "vitorias": 10,
+        "vitorias": 11,
         "derrotas": 4,
         "empates": 0,
-        "aproveitamento": 0.714,
-        "atras": 2.5,
+        "aproveitamento": 0.733,
+        "atras": 2,
         "naConferencia": "9-2",
         "naDivisao": "4-1",
-        "sequencia": 2,
+        "sequencia": 3,
         "situacao": "z"
       },
       {
@@ -411,25 +411,10 @@
         "situacao": "e"
       },
       {
-        "sigla": "DAL",
-        "conferencia": "NFC",
-        "divisao": "Leste",
-        "seed": 12,
-        "vitorias": 5,
-        "derrotas": 9,
-        "empates": 0,
-        "aproveitamento": 0.357,
-        "atras": 7.5,
-        "naConferencia": "2-8",
-        "naDivisao": "2-2",
-        "sequencia": -3,
-        "situacao": "e"
-      },
-      {
         "sigla": "NO",
         "conferencia": "NFC",
         "divisao": "Sul",
-        "seed": 13,
+        "seed": 12,
         "vitorias": 5,
         "derrotas": 10,
         "empates": 0,
@@ -438,6 +423,21 @@
         "naConferencia": "3-7",
         "naDivisao": "1-3",
         "sequencia": 2,
+        "situacao": "e"
+      },
+      {
+        "sigla": "DAL",
+        "conferencia": "NFC",
+        "divisao": "Leste",
+        "seed": 13,
+        "vitorias": 5,
+        "derrotas": 10,
+        "empates": 0,
+        "aproveitamento": 0.333,
+        "atras": 8,
+        "naConferencia": "2-8",
+        "naDivisao": "2-2",
+        "sequencia": -4,
         "situacao": "e"
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-28T02:29:26.759Z",
-  "verificadoEm": "2026-12-27"
+  "atualizadoEm": "2026-12-28T10:08:56.915Z",
+  "verificadoEm": "2026-12-28"
 }
