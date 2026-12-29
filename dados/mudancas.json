@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-29T11:23:48.738Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873155",
+          "jogo": "NYG @ DET",
+          "rotulo": "Semana 16",
+          "placar": "10 x 17"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-28T10:08:54.888Z",
       "origem": "sync-espn",
       "mudancas": [

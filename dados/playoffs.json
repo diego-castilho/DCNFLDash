@@ -276,25 +276,10 @@
         "situacao": "x"
       },
       {
-        "sigla": "NYG",
-        "conferencia": "NFC",
-        "divisao": "Leste",
-        "seed": 3,
-        "vitorias": 8,
-        "derrotas": 5,
-        "empates": 1,
-        "aproveitamento": 0.607,
-        "atras": 4,
-        "naConferencia": "3-5-1",
-        "naDivisao": "2-1-1",
-        "sequencia": 1,
-        "situacao": null
-      },
-      {
         "sigla": "CAR",
         "conferencia": "NFC",
         "divisao": "Sul",
-        "seed": 4,
+        "seed": 3,
         "vitorias": 9,
         "derrotas": 6,
         "empates": 0,
@@ -306,18 +291,33 @@
         "situacao": "z"
       },
       {
+        "sigla": "NYG",
+        "conferencia": "NFC",
+        "divisao": "Leste",
+        "seed": 4,
+        "vitorias": 8,
+        "derrotas": 6,
+        "empates": 1,
+        "aproveitamento": 0.567,
+        "atras": 4.5,
+        "naConferencia": "3-6-1",
+        "naDivisao": "2-1-1",
+        "sequencia": -1,
+        "situacao": null
+      },
+      {
         "sigla": "DET",
         "conferencia": "NFC",
         "divisao": "Norte",
         "seed": 5,
-        "vitorias": 11,
+        "vitorias": 12,
         "derrotas": 3,
         "empates": 0,
-        "aproveitamento": 0.786,
-        "atras": 1.5,
-        "naConferencia": "7-2",
+        "aproveitamento": 0.8,
+        "atras": 1,
+        "naConferencia": "8-2",
         "naDivisao": "3-1",
-        "sequencia": 3,
+        "sequencia": 4,
         "situacao": "x"
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-28T10:08:56.915Z",
+  "atualizadoEm": "2026-12-29T11:23:50.351Z",
   "verificadoEm": "2026-12-29"
 }
