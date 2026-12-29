@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2026-12-28T10:08:54.886Z",
-  "verificadoEm": "2026-12-28",
+  "atualizadoEm": "2026-12-29T03:22:36.951Z",
+  "verificadoEm": "2026-12-29",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -7097,9 +7097,9 @@
           "mandante": "DET",
           "kickoff": "2026-12-29T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "agendado",
+          "estado": "andamento",
           "placar": null,
-          "parcial": null,
+          "parcial": "2:52 - 3rd",
           "local": {
             "estadio": "Ford Field",
             "cidade": "Detroit",
