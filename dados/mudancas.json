@@ -1,6 +1,24 @@
 {
   "entradas": [
     {
+      "quando": "2026-12-31T08:17:44.926Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Commanders @ Jaguars",
+          "rotulo": "Semana 17",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Chiefs @ Chargers",
+          "rotulo": "Semana 17",
+          "canais": "sportv"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-29T11:23:48.738Z",
       "origem": "sync-espn",
       "mudancas": [
