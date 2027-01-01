@@ -1,7 +1,7 @@
 {
   "temporada": 2026,
-  "atualizadoEm": "2027-01-01T02:57:26.965Z",
-  "verificadoEm": "2026-12-31",
+  "atualizadoEm": "2027-01-01T10:35:44.569Z",
+  "verificadoEm": "2027-01-01",
   "fonte": "ESPN scoreboard API",
   "totalJogos": 285,
   "semanas": [
@@ -7136,9 +7136,12 @@
           "mandante": "CIN",
           "kickoff": "2027-01-01T01:15Z",
           "horarioAConfirmar": false,
-          "estado": "andamento",
-          "placar": null,
-          "parcial": "Halftime",
+          "estado": "final",
+          "placar": {
+            "visitante": 30,
+            "mandante": 37
+          },
+          "parcial": null,
           "local": {
             "estadio": "Paycor Stadium",
             "cidade": "Cincinnati",

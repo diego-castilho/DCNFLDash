@@ -1,6 +1,57 @@
 {
   "entradas": [
     {
+      "quando": "2027-01-01T10:35:46.425Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Giants @ Cowboys",
+          "rotulo": "Semana 17",
+          "canais": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Seahawks @ Panthers",
+          "rotulo": "Semana 17",
+          "canais": "espn"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Eagles @ 49ers",
+          "rotulo": "Semana 17",
+          "canais": "espn",
+          "de": "sportv"
+        },
+        {
+          "tipo": "canal confirmado",
+          "jogo": "Lions @ Bears",
+          "rotulo": "Semana 17",
+          "canais": "sportv, getv"
+        },
+        {
+          "tipo": "canal alterado",
+          "jogo": "Broncos @ Patriots",
+          "rotulo": "Semana 17",
+          "canais": "sportv",
+          "de": "sportv"
+        }
+      ]
+    },
+    {
+      "quando": "2027-01-01T10:35:44.577Z",
+      "origem": "sync-espn",
+      "mudancas": [
+        {
+          "tipo": "placar final",
+          "id": "401873156",
+          "jogo": "BAL @ CIN",
+          "rotulo": "Semana 17",
+          "placar": "30 x 37"
+        }
+      ]
+    },
+    {
       "quando": "2026-12-31T08:17:44.926Z",
       "origem": "sync-grade-br",
       "mudancas": [

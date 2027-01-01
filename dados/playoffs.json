@@ -53,15 +53,15 @@
         "conferencia": "AFC",
         "divisao": "Norte",
         "seed": 4,
-        "vitorias": 10,
+        "vitorias": 11,
         "derrotas": 5,
         "empates": 0,
-        "aproveitamento": 0.667,
-        "atras": 3,
-        "naConferencia": "7-3",
-        "naDivisao": "2-2",
-        "sequencia": 1,
-        "situacao": null
+        "aproveitamento": 0.688,
+        "atras": 2.5,
+        "naConferencia": "8-3",
+        "naDivisao": "3-2",
+        "sequencia": 2,
+        "situacao": "z"
       },
       {
         "sigla": "KC",
@@ -174,13 +174,13 @@
         "divisao": "Norte",
         "seed": 12,
         "vitorias": 5,
-        "derrotas": 9,
+        "derrotas": 10,
         "empates": 1,
-        "aproveitamento": 0.367,
-        "atras": 7.5,
-        "naConferencia": "3-6-1",
-        "naDivisao": "1-2-1",
-        "sequencia": 1,
+        "aproveitamento": 0.344,
+        "atras": 8,
+        "naConferencia": "3-7-1",
+        "naDivisao": "1-3-1",
+        "sequencia": -1,
         "situacao": "e"
       },
       {
@@ -488,6 +488,6 @@
     ]
   },
   "fonte": "ESPN · campo playoffSeed da classificação oficial",
-  "atualizadoEm": "2026-12-29T11:23:50.351Z",
-  "verificadoEm": "2026-12-31"
+  "atualizadoEm": "2027-01-01T10:35:46.615Z",
+  "verificadoEm": "2027-01-01"
 }
