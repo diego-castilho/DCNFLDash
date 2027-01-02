@@ -1,6 +1,19 @@
 {
   "entradas": [
     {
+      "quando": "2027-01-02T06:52:31.270Z",
+      "origem": "sync-grade-br",
+      "mudancas": [
+        {
+          "tipo": "canal alterado",
+          "jogo": "Texans @ Packers",
+          "rotulo": "Semana 17",
+          "canais": "espn",
+          "de": "espn"
+        }
+      ]
+    },
+    {
       "quando": "2027-01-01T10:35:46.425Z",
       "origem": "sync-grade-br",
       "mudancas": [

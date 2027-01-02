@@ -759,8 +759,8 @@
       "canais": [
         "espn"
       ],
-      "fonte": "regra fixa · Monday Night · pacote da ESPN",
-      "url": "",
+      "fonte": "agenda ge.globo",
+      "url": "https://ge.globo.com/agenda/",
       "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
