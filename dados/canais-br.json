@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-02",
   "jogos": {
     "1:NE@SEA": {
       "semana": 1,
@@ -246,7 +246,7 @@
       ],
       "fonte": "regra fixa · Sunday Night · pacote do SporTV",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "5:BUF@LAR": {
@@ -259,7 +259,7 @@
       ],
       "fonte": "regra fixa · Monday Night · pacote da ESPN",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "6:SEA@DEN": {
@@ -392,7 +392,7 @@
       ],
       "fonte": "regra fixa · Thursday Night · pacote do SporTV",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "9:TB@CHI": {
@@ -458,7 +458,7 @@
       ],
       "fonte": "regra fixa · Monday Night · pacote da ESPN",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "11:IND@HOU": {
@@ -511,7 +511,7 @@
       ],
       "fonte": "regra fixa · Netflix transmite globalmente",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "12:NE@LAC": {
@@ -550,7 +550,7 @@
       ],
       "fonte": "regra fixa · Thursday Night · pacote do SporTV",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "13:HOU@PIT": {
@@ -683,7 +683,7 @@
       ],
       "fonte": "regra fixa · Netflix transmite globalmente",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "16:BUF@DEN": {
@@ -696,7 +696,7 @@
       ],
       "fonte": "regra fixa · Netflix transmite globalmente",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "16:JAX@DAL": {
@@ -735,7 +735,7 @@
       ],
       "fonte": "regra fixa · Thursday Night · pacote do SporTV",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:PHI@SF": {
@@ -748,7 +748,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:HOU@GB": {
@@ -761,7 +761,7 @@
       ],
       "fonte": "regra fixa · Monday Night · pacote da ESPN",
       "url": "",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "2:PIT@NE": {
@@ -1575,7 +1575,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "16:CIN@IND": {
@@ -1640,7 +1640,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:KC@LAC": {
@@ -1653,7 +1653,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:NYG@DAL": {
@@ -1666,7 +1666,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:SEA@CAR": {
@@ -1679,7 +1679,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     },
     "17:DET@CHI": {
@@ -1693,7 +1693,7 @@
       ],
       "fonte": "agenda ge.globo",
       "url": "https://ge.globo.com/agenda/",
-      "checadoEm": "2027-01-01",
+      "checadoEm": "2027-01-02",
       "confianca": "confirmado"
     }
   }
